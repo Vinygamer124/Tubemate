@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Normaali</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>Viimeksi käynyt sivu</item>
+        <item>YouTube</item>
+        <item>Sivuston luettelo</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>Nimen mukaan (A-Ö)</item>
+        <item>Nimen mukaan (Ö-A)</item>
+        <item>Ajan mukaan (Uusin ensin)</item>
+        <item>Ajan mukaan (Vanhin ensin)</item>
+        <item>Koon mukaan (Suurin ensin)</item>
+        <item>Koon mukaan (Pienin ensin)</item>
+        <item>Tilan mukaan (Keskeytetty ensin)</item>
+    </string-array>
+</resources>

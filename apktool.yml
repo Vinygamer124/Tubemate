@@ -1,0 +1,84 @@
+version: 2.10.0
+apkFileName: tubemate.apk
+isFrameworkApk: false
+usesFramework:
+  ids:
+  - 1
+  tag: null
+sdkInfo:
+  minSdkVersion: 19
+  targetSdkVersion: 34
+packageInfo:
+  forcedPackageId: 127
+  renameManifestPackage: null
+versionInfo:
+  versionCode: 1611
+  versionName: 3.5.2
+resourcesAreCompressed: false
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  DebugProbesKt.bin: 8
+  androidsupportmultidexversion.txt: 8
+  client_analytics.proto: 8
+  firebase-abt.properties: 8
+  firebase-analytics.properties: 8
+  firebase-annotations.properties: 8
+  firebase-config.properties: 8
+  firebase-core.properties: 8
+  firebase-encoders-proto.properties: 8
+  firebase-encoders.properties: 8
+  firebase-iid-interop.properties: 8
+  firebase-iid.properties: 8
+  firebase-measurement-connector.properties: 8
+  kotlin-tooling-metadata.json: 8
+  play-services-ads-identifier.properties: 8
+  play-services-analytics-impl.properties: 8
+  play-services-analytics.properties: 8
+  play-services-base.properties: 8
+  play-services-basement.properties: 8
+  play-services-cast-framework.properties: 8
+  play-services-cast.properties: 8
+  play-services-cronet.properties: 8
+  play-services-flags.properties: 8
+  play-services-location.properties: 8
+  play-services-measurement-api.properties: 8
+  play-services-measurement-base.properties: 8
+  play-services-measurement-impl.properties: 8
+  play-services-measurement-sdk-api.properties: 8
+  play-services-measurement-sdk.properties: 8
+  play-services-measurement.properties: 8
+  play-services-stats.properties: 8
+  play-services-tagmanager-v4-impl.properties: 8
+  play-services-tasks.properties: 8
+  transport-api.properties: 8
+  google/protobuf/any.proto: 8
+  google/protobuf/api.proto: 8
+  google/protobuf/duration.proto: 8
+  google/protobuf/empty.proto: 8
+  google/protobuf/field_mask.proto: 8
+  google/protobuf/source_context.proto: 8
+  google/protobuf/struct.proto: 8
+  google/protobuf/timestamp.proto: 8
+  google/protobuf/type.proto: 8
+  google/protobuf/wrappers.proto: 8
+  okhttp3/internal/publicsuffix/publicsuffixes.gz: 8
+  src/google/protobuf/any.proto: 8
+  src/google/protobuf/api.proto: 8
+  src/google/protobuf/duration.proto: 8
+  src/google/protobuf/empty.proto: 8
+  src/google/protobuf/field_mask.proto: 8
+  src/google/protobuf/source_context.proto: 8
+  src/google/protobuf/struct.proto: 8
+  src/google/protobuf/timestamp.proto: 8
+  src/google/protobuf/type.proto: 8
+  src/google/protobuf/wrappers.proto: 8
+doNotCompress:
+- resources.arsc
+- png
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- jpg
+- res/raw/insightconfig.bin
+- ogg
+- res/raw/icon_tubemate

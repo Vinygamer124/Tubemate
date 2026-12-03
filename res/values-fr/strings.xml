@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_home_description">"Revenir à l'accueil"</string>
+    <string name="abc_action_bar_up_description">Revenir en haut de la page</string>
+    <string name="abc_action_menu_overflow_description">Autres options</string>
+    <string name="abc_action_mode_done">OK</string>
+    <string name="abc_activity_chooser_view_see_all">Tout afficher</string>
+    <string name="abc_activitychooserview_choose_application">Sélectionner une application</string>
+    <string name="abc_capital_off">NON</string>
+    <string name="abc_capital_on">OUI</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">supprimer</string>
+    <string name="abc_menu_enter_shortcut_label">entrée</string>
+    <string name="abc_menu_function_shortcut_label">Fonction+</string>
+    <string name="abc_menu_meta_shortcut_label">Méta+</string>
+    <string name="abc_menu_shift_shortcut_label">Maj+</string>
+    <string name="abc_menu_space_shortcut_label">espace</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Rechercher…</string>
+    <string name="abc_searchview_description_clear">Effacer la requête</string>
+    <string name="abc_searchview_description_query">Requête de recherche</string>
+    <string name="abc_searchview_description_search">Rechercher</string>
+    <string name="abc_searchview_description_submit">Envoyer la requête</string>
+    <string name="abc_searchview_description_voice">Recherche vocale</string>
+    <string name="abc_shareactionprovider_share_with">Partager avec</string>
+    <string name="abc_shareactionprovider_share_with_application">Partager avec %s</string>
+    <string name="abc_toolbar_collapse_description">Réduire</string>
+    <string name="ad_or_no_cc">"Veuillez réessayer.
+Une publicité est peut-être en cours de lecture, ou cette vidéo n'est pas prise en charge sans sous-titres."</string>
+    <string name="add_folder">Nouveau répertoire</string>
+    <string name="add_to_bookmarks">Ajouter aux favoris</string>
+    <string name="add_to_playlist">Ajouter à la liste de lecture</string>
+    <string name="added_to_bookmarks">Ajouté aux favoris.</string>
+    <string name="adding_files_in_x">"Ajout des fichiers vidéo de ' %1$s ' à la bibliothèque."</string>
+    <string name="adfree_location_req">"Vous devez autoriser l'autorisation de localisation pour utiliser la version sans publicité.
+Veuillez l'autoriser dans les paramètres."</string>
+    <string name="advanced">Avancé</string>
+    <string name="agree">"D'accord"</string>
+    <string name="album">Album.</string>
+    <string name="all_file_access">"Après la mise à jour du SDK Android, TubeMate a besoin de « tous les accès aux fichiers » pour télécharger les fichiers dans un emplacement accessible à l'utilisateur. (Ne vous inquiétez pas, TubeMate ne gère que les fichiers liés au téléchargement.)
+
+Dans l'écran suivant, faites défiler vers le bas pour trouver TubeMate et l'autoriser."</string>
+    <string name="all_file_access_s">Pour télécharger des fichiers dans un dossier accessible.</string>
+    <string name="all_playlist">Toutes les listes de lecture</string>
+    <string name="already_exist">Existe déjà</string>
+    <string name="artist">Artiste</string>
+    <string name="ask_cal_user">Vivez-vous en Californie?</string>
+    <string name="audio">Audio</string>
+    <string name="audio_folder">Dossier audio</string>
+    <string name="background">Arrière-plan</string>
+    <string name="basics">Notions de base</string>
+    <string name="block_autoplay">Bloquer la lecture automatique</string>
+    <string name="browsing_history">Historique de navigation</string>
+    <string name="can_not_play">Impossible de jouer</string>
+    <string name="canceled">Annulé.</string>
+    <string name="captions">Sous-titres</string>
+    <string name="cast_ad_label">Annonce</string>
+    <string name="cast_alternative_resolution">"La résolution n'est pas compatible avec Chromecast. Il sera joué dans %s ."</string>
+    <string name="cast_casting_to_device">"Diffusion sur l'appareil %1$s…"</string>
+    <string name="cast_closed_captions">Sous-titres</string>
+    <string name="cast_closed_captions_unavailable">Sous-titres indisponibles</string>
+    <string name="cast_connecting">Connexion au Chromecast...</string>
+    <string name="cast_connecting_to_device">Connexion à %1$s…</string>
+    <string name="cast_device_chooser_searching_for_devices">"Recherche d'appareils…"</string>
+    <string name="cast_device_chooser_title">Caster sur</string>
+    <string name="cast_disconnect">Déconnecter</string>
+    <string name="cast_dynamic_group_name_format">%1$s + %2$d</string>
+    <string name="cast_error_warning">"Une erreur s'est produite avec Chromecast. Veuillez réessayer."</string>
+    <string name="cast_expanded_controller_ad_image_description">"Image affichée lorsque l'émetteur Cast diffuse une annonce"</string>
+    <string name="cast_expanded_controller_ad_in_progress">Annonce en cours</string>
+    <string name="cast_expanded_controller_background_image">"Image de l'album"</string>
+    <string name="cast_expanded_controller_live_head_description">La position actuelle est au début de la diffusion en direct</string>
+    <string name="cast_expanded_controller_live_stream_indicator">Diffusion en direct</string>
+    <string name="cast_expanded_controller_loading">Chargement…</string>
+    <string name="cast_expanded_controller_skip_ad_label">"Ignorer l'annonce"</string>
+    <string name="cast_expanded_controller_skip_ad_text">"Vous pourrez l'ignorer l'annonce dans %1$d…"</string>
+    <string name="cast_forward">Avancer</string>
+    <string name="cast_forward_10">Avancer de 10 secondes</string>
+    <string name="cast_forward_30">Avancer de 30 secondes</string>
+    <string name="cast_intro_overlay_button_text">@android:string/ok</string>
+    <string name="cast_live_label">EN DIRECT</string>
+    <string name="cast_mute">Couper le son</string>
+    <string name="cast_notification_connected_message">Connecté à %1$s</string>
+    <string name="cast_notification_connecting_message">Connexion à %1$s…</string>
+    <string name="cast_notification_default_channel_name">Cast</string>
+    <string name="cast_notification_disconnect">Déconnecter</string>
+    <string name="cast_pause">Suspendre</string>
+    <string name="cast_play">Lire</string>
+    <string name="cast_play_service_update">"Pour utiliser la fonctionnalité Chromecast, vous devez mettre à jour les services Google Play.
+Si vous n'en avez pas besoin, cliquez simplement sur \"Continuer\"."</string>
+    <string name="cast_rewind">Retour arrière</string>
+    <string name="cast_rewind_10">Retour arrière de 10 secondes</string>
+    <string name="cast_rewind_30">Retour arrière de 30 secondes</string>
+    <string name="cast_seek_bar">Barre avec curseur de lecture</string>
+    <string name="cast_skip_next">"Passer à l'élément suivant"</string>
+    <string name="cast_skip_prev">"Passer à l'élément précédent"</string>
+    <string name="cast_stop">Arrêter</string>
+    <string name="cast_stop_live_stream">Arrêter la diffusion en direct</string>
+    <string name="cast_tracks_chooser_dialog_audio">Fichiers audio</string>
+    <string name="cast_tracks_chooser_dialog_cancel">Annuler</string>
+    <string name="cast_tracks_chooser_dialog_closed_captions">Sous-titres</string>
+    <string name="cast_tracks_chooser_dialog_default_track_name">Suivre la position \"%1$d\"</string>
+    <string name="cast_tracks_chooser_dialog_none">Aucun</string>
+    <string name="cast_tracks_chooser_dialog_ok">Correct</string>
+    <string name="cast_tracks_chooser_dialog_subtitles">Sous-titres</string>
+    <string name="cast_unmute">Réactiver le son</string>
+    <string name="cast_zero_devices_found">"Aucun appareil trouvé.
+"</string>
+    <string name="cast_zero_devices_learn_more_description"><a href="https://support.google.com/chromecastbuiltin/answer/3006709">Découvrez</a>" comment caster vos contenus sur d'autres appareils."</string>
+    <string name="check_for_updates">Vérifier les mises à jour</string>
+    <string name="check_gallery">"Veuillez vérifier votre galerie d'images pour votre image téléchargée"</string>
+    <string name="check_old_versions">Vérifier les anciennes versions</string>
+    <string name="check_translation_contributors">De nombreux contributeurs ont traduit TubeMate dans leurs langues. Vous pouvez les rejoindre.</string>
+    <string name="choose_a_folder">Choisissez un dossier</string>
+    <string name="choose_a_video">Choisissez une vidéo à télécharger.</string>
+    <string name="choose_videos">Sélectionnez les vidéos à télécharger</string>
+    <string name="clear_default_app">"Effacer l'application par défaut"</string>
+    <string name="clear_history">"Effacer l'historique"</string>
+    <string name="clear_local_cache">Vider le cache interne</string>
+    <string name="clearing_local_cache_could_solve_the_problem">"Avez-vous un problème? L'effacement du cache local pourrait le résoudre."</string>
+    <string name="click_a_video_first">"TubeMate a besoin d'informations pour l'analyse.
+Veuillez cliquer une fois sur une vidéo de la page YouTube, puis réessayer."</string>
+    <string name="clipboard_detection_is_disabled">"\"La détection d'URL est désactivée. TubeMate ne peut pas détecter la copie d'URL depuis Facebook, Instagram et d'autres applications. Vous pourrez l'activer dans les paramètres plus tard.\""</string>
+    <string name="clipboard_noti_message">"Appuyez ici pour ouvrir l'URL de la vidéo copiée."</string>
+    <string name="close">Fermer</string>
+    <string name="close_current_window">Voulez-vous fermer la fenêtre actuelle?</string>
+    <string name="com_copyright_not_supported_us">"Le téléchargement de musique n'est plus possible. Lire http://bit.ly/2gNYq6l"</string>
+    <string name="common_google_play_services_enable_button">Activer</string>
+    <string name="common_google_play_services_enable_text">"%1$s ne fonctionnera pas tant que vous n'aurez pas activé les services Google Play."</string>
+    <string name="common_google_play_services_enable_title">Activer les services Google Play</string>
+    <string name="common_google_play_services_install_button">Installer</string>
+    <string name="common_google_play_services_install_text">%1$s ne fonctionnera pas sans les services Google Play, qui ne sont pas installés sur votre appareil.</string>
+    <string name="common_google_play_services_install_title">Installer les services Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Disponibilité des services Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Erreur liée aux services Google Play</string>
+    <string name="common_google_play_services_unknown_issue">"L'application %1$s rencontre des problèmes avec les services Google Play. Veuillez réessayer."</string>
+    <string name="common_google_play_services_unsupported_text">%1$s ne fonctionnera pas sans les services Google Play, qui ne sont pas compatibles avec votre appareil.</string>
+    <string name="common_google_play_services_update_button">Mettre à jour</string>
+    <string name="common_google_play_services_update_text">"%1$s ne fonctionnera pas tant que vous n'aurez pas mis à jour les services Google Play."</string>
+    <string name="common_google_play_services_update_title">Mettre à jour les services Google Play</string>
+    <string name="common_google_play_services_updating_text">%1$s ne fonctionnera pas sans les services Google Play, qui sont en cours de mise à jour.</string>
+    <string name="common_google_play_services_wear_update_text">La nouvelle version des services Google Play est nécessaire. Elle sera bientôt installée automatiquement.</string>
+    <string name="common_open_on_phone">Ouvrir sur le téléphone</string>
+    <string name="common_signin_button_text">Se connecter</string>
+    <string name="common_signin_button_text_long">Se connecter avec Google</string>
+    <string name="completed">Terminé</string>
+    <string name="connecting_server">Connexion au serveur</string>
+    <string name="connection">Connexion</string>
+    <string name="connections_on_mobile">Nombre de connexions (3G/4G)</string>
+    <string name="connections_on_wifi">Nombre de connexions (Wi-Fi)</string>
+    <string name="convert">Convertir</string>
+    <string name="converter_can_not_access_folder">"' %1$s ' ne peut pas accéder à la mémoire externe de ' %2$s '."</string>
+    <string name="converter_enables_1080p_and_audio">Permet de télécharger en 1080p avec un fichier audio.</string>
+    <string name="converting_without_app_switching">"Conversion sans changer d'application."</string>
+    <string name="copy">Copier</string>
+    <string name="copy_link_url">"Copier l'adresse du lien"</string>
+    <string name="create">Créer</string>
+    <string name="current_playlist">Liste de lecture actuelle</string>
+    <string name="current_version">Version actuelle</string>
+    <string name="default_caption_language">Langue des sous-titres par défaut</string>
+    <string name="delete_all">Supprimer tout</string>
+    <string name="delete_caption">Supprimer les sous-titres</string>
+    <string name="delete_file_from_device">Supprimer le fichier du périphérique</string>
+    <string name="delete_unused_image_files">Supprime les fichiers image inutilisés et les caches locaux.</string>
+    <string name="description">Description</string>
+    <string name="desktop_mode_required">"Pour télécharger une vidéo, il faut passer en mode bureau. Vous pouvez revenir en mode mobile dans les paramètres.
+Voulez-vous poursuivre?"</string>
+    <string name="desktop_pc">Bureau</string>
+    <string name="device_doesnt_support_it">Le périphérique ne le prend pas en charge.</string>
+    <string name="disable_clip_noti">"Désactiver la notification d'ouverture de la copie d'URL"</string>
+    <string name="disagree">"Pas d'accord"</string>
+    <string name="dnlist_play_music">"Lire comme une musique
+"</string>
+    <string name="do_you_like_to_continue">Voulez-vous continuer?</string>
+    <string name="do_you_really_want_remove_it">Voulez-vous vraiment le supprimer ?</string>
+    <string name="do_you_want_clear_cache">Voulez-vous effacer le cache local?</string>
+    <string name="do_you_want_exit">Voulez-vous quitter?</string>
+    <string name="do_you_want_play_with_caption">Voulez-vous afficher des sous-titres ?</string>
+    <string name="do_you_want_stop_all_before_exit">Voulez-vous arrêter tout le téléchargement avant de quitter?</string>
+    <string name="do_you_want_to_use_internal_player">"Voulez-vous utiliser le lecteur interne? 
+Vous pourrez changer ce choix dans les paramètres plus tard."</string>
+    <string name="do_you_want_try_again">Voulez-vous essayer à nouveau?</string>
+    <string name="do_you_want_update">Voulez-vous mettre à jour ?</string>
+    <string name="dont_forget_back_to_mobile">"L'analyse est terminée. N'oubliez pas que vous êtes en mode bureau."</string>
+    <string name="dont_show_message_again">Ne plus afficher ce message.</string>
+    <string name="down_ask_edit_meta">Voulez-vous éditer les métadonnées avant de télécharger?</string>
+    <string name="down_warn_edit_meta">"Trop de fichiers pour modifier les métadonnées.
+Vous pourrez modifier les métadonnées après le téléchargement."</string>
+    <string name="download">Télécharger</string>
+    <string name="download_8k">Téléchargement 8K (expérimental)</string>
+    <string name="download_8k_desc">"\"Activez l'option 8K. (Les vidéos 8K ne seront pas lues correctement sur les téléphones)\""</string>
+    <string name="download_as_mp3">Télécharger en MP3</string>
+    <string name="download_available_captions">"Téléchargez les sous-titres disponibles et enregistrez-le en tant que fichier '.smi'."</string>
+    <string name="download_button_show_up_in_video_page">"Le bouton de téléchargement s'affichera dans la page vidéo."</string>
+    <string name="download_captions">Télécharger les sous-titres</string>
+    <string name="download_folder_permission">"\"À partir d'Android 10, TubeMate a besoin d'une autorisation d'accès pour installer une mise à jour. Veuillez l'autoriser, puis réessayer.\""</string>
+    <string name="download_options">Options de téléchargement</string>
+    <string name="downloader_err_file_exist">Le fichier existe déjà.</string>
+    <string name="downloading_copyright_contents_prohibited">"Le téléchargement de contenu protégé n'est pas pris en charge.
+Vous pouvez le chercher sur des sites de musique externes."</string>
+    <string name="downloading_file">Téléchargement du fichier</string>
+    <string name="downloads_videos_over_wifi_only">Télécharger les vidéos sur un réseau Wi-Fi uniquement.</string>
+    <string name="edit">Editer</string>
+    <string name="edit_music">"Couper, modifier les informations musicales/l'art de l'album"</string>
+    <string name="encrypted_might_not_downloadable">"Parfois, les vidéos marquées «*» peuvent ne pas être téléchargeables. Si c'est le cas, ne vous inquiétez pas. Nous allons le réparer rapidement."</string>
+    <string name="enqueue_download">"Mettre en file d'attente pour télécharger plus tard"</string>
+    <string name="enqueue_only_guide">"Si vous choisissez de mettre en fichier d'attente, le téléchargement ne démarrera pas immédiatement. Vous pouvez ensuite commencer le téléchargement en cliquant sur «Reprendre» ou «Reprendre tout» dans le menu."</string>
+    <string name="enter_keyword">Entrez un mot clé</string>
+    <string name="enter_title">Entrez le titre</string>
+    <string name="error">Erreur</string>
+    <string name="exit">Quitter</string>
+    <string name="exo_controls_cc_disabled_description">Activer les sous-titres</string>
+    <string name="exo_controls_cc_enabled_description">Désactiver les sous-titres</string>
+    <string name="exo_controls_fastforward_description">Avance rapide</string>
+    <string name="exo_controls_fullscreen_enter_description">Activer le mode plein écran</string>
+    <string name="exo_controls_fullscreen_exit_description">Quitter le mode plein écran</string>
+    <string name="exo_controls_hide">Masquer les commandes du lecteur</string>
+    <string name="exo_controls_next_description">Suivant</string>
+    <string name="exo_controls_overflow_hide_description">Masquer les paramètres supplémentaires</string>
+    <string name="exo_controls_overflow_show_description">Afficher les paramètres supplémentaires</string>
+    <string name="exo_controls_pause_description">Pause</string>
+    <string name="exo_controls_play_description">Lecture</string>
+    <string name="exo_controls_playback_speed">Vitesse</string>
+    <string name="exo_controls_previous_description">Précédent</string>
+    <string name="exo_controls_repeat_all_description">Mode actuel : tout répéter. Changer le mode répétition.</string>
+    <string name="exo_controls_repeat_off_description">Mode actuel : sans répétition. Changer le mode répétition.</string>
+    <string name="exo_controls_repeat_one_description">Mode actuel : une répétition. Changer le mode répétition.</string>
+    <string name="exo_controls_rewind_description">Retour arrière</string>
+    <string name="exo_controls_seek_bar_description">Progression de la lecture</string>
+    <string name="exo_controls_settings_description">Paramètres</string>
+    <string name="exo_controls_show">Afficher les commandes du lecteur</string>
+    <string name="exo_controls_shuffle_off_description">Activer le mode aléatoire</string>
+    <string name="exo_controls_shuffle_on_description">Désactiver le mode aléatoire</string>
+    <string name="exo_controls_stop_description">Arrêter</string>
+    <string name="exo_controls_vr_description">Mode RV</string>
+    <string name="exo_download_completed">Téléchargement terminé</string>
+    <string name="exo_download_description">Télécharger</string>
+    <string name="exo_download_downloading">Téléchargement…</string>
+    <string name="exo_download_failed">Échec du téléchargement</string>
+    <string name="exo_download_notification_channel_name">Téléchargements</string>
+    <string name="exo_download_paused">Téléchargements mis en pause</string>
+    <string name="exo_download_paused_for_network">Téléchargements en attente de réseau</string>
+    <string name="exo_download_paused_for_wifi">Téléchargements en attente de Wi-Fi</string>
+    <string name="exo_download_removing">Suppression des téléchargements…</string>
+    <string name="exo_item_list">%1$s, %2$s</string>
+    <string name="exo_track_bitrate">%1$.2f Mbit/s</string>
+    <string name="exo_track_mono">Mono</string>
+    <string name="exo_track_resolution">%1$d × %2$d</string>
+    <string name="exo_track_role_alternate">Piste alternative</string>
+    <string name="exo_track_role_closed_captions">Sous-titres</string>
+    <string name="exo_track_role_commentary">Commentaires</string>
+    <string name="exo_track_role_supplementary">Piste supplémentaire</string>
+    <string name="exo_track_selection_auto">Automatique</string>
+    <string name="exo_track_selection_none">Aucun</string>
+    <string name="exo_track_selection_title_audio">Audio</string>
+    <string name="exo_track_stereo">Stéréo</string>
+    <string name="exo_track_surround">Son surround</string>
+    <string name="exo_track_surround_5_point_1">Son surround 5.1</string>
+    <string name="exo_track_surround_7_point_1">Son surround 7.1</string>
+    <string name="exo_track_unknown">Inconnu</string>
+    <string name="exo_track_unknown_name">Inconnu (%1$s)</string>
+    <string name="expand_button_title">Paramètres avancés</string>
+    <string name="external_player">Lecteur externe</string>
+    <string name="external_player_is_required">Un lecteur externe est requis.</string>
+    <string name="external_sd_access">"Afin d'utiliser la zone partagée de votre carte SD amovible, veuillez autoriser l'accès à celle-ci.
+Pour Android 10, cliquez sur le bouton Autoriser en bas de l'écran suivant."</string>
+    <string name="external_storage">Stockage Externe</string>
+    <string name="extract_audio">"Extraire l'audio"</string>
+    <string name="fail">Echec</string>
+    <string name="failed_to_add_playlist">"Impossible de l'ajouter à la liste de lecture."</string>
+    <string name="failed_to_change_metadata">Impossible de modifier les métadonnées.</string>
+    <string name="failed_to_connect_server">Impossible de se connecter au serveur.</string>
+    <string name="failed_to_download">Téléchargement impossible</string>
+    <string name="failed_to_parse_video">"Impossible d'analyser la vidéo."</string>
+    <string name="fast_download">Téléchargement rapide</string>
+    <string name="faster_mp3_encoder">Convertisseur MP3 plus rapide</string>
+    <string name="fb_webview_login_error">"Vous devez d'abord vous connecter à Facebook. Ensuite, vous pouvez vous connecter à Instagram avec un compte Facebook."</string>
+    <string name="feedback">"Retour d'information"</string>
+    <string name="file_not_found">"Le fichier n'a pas été trouvé"</string>
+    <string name="fix_yt_403">"Vous (votre adresse IP) êtes peut-être bloqué par YouTube et il existe plusieurs options que vous pouvez essayer pour résoudre ce problème.
+- Vider le cache local (Web)
+- Connectez-vous à YouTube
+- \"Effacer les données\" dans les informations de l'application (stockage)
+- Et changez de réseau ou essayez simplement plus tard après un certain temps (heures à jours)
+
+Veuillez choisir l'option que vous souhaitez essayer.\""</string>
+    <string name="folder_has_been_changed">Le dossier a été modifié.</string>
+    <string name="folder_will_be_deleted_when_uninstalling">Le dossier sera supprimé si %1$s est désinstallé. Veuillez sauvegarder vos fichiers multimédias avant de désinstaller %1$s .</string>
+    <string name="for_advertisement_only">"pour la publicité et l'analyse."</string>
+    <string name="for_clipboard_shortcut">"\"'DRAW OVER OTHER APPS' est requis pour détecter la copie du lien vers le presse-papiers. Lorsque vous copiez un lien vidéo depuis Facebook, Instagram et d'autres applications, vous pouvez y accéder immédiatement avec TubeMate.\""</string>
+    <string name="format_will_supported_later">"Désolé, ce format n'est pas encore supporté. Mais cela sera supporté plus tard."</string>
+    <string name="genuine_site_notice">"&lt;B>Restez en sécurité ! Obtenez la dernière version de TubeMate sur le site Web officiel :
+
+- https://tubemate.net
+
+
+* Attention !&lt;/B> L'installation de TubeMate à partir de sources non officielles peut être dangereuse.
+Nous vous recommandons d'éviter ces sites Web non officiels. :
+- https://tubemate.tools
+- https://tubemate.tube
+- https://tubemateapk.org
+"</string>
+    <string name="guide_download_resolution">Sélectionnez la résolution de téléchargement</string>
+    <string name="guide_download_swipe">Balayez vers la gauche pour vérifier le téléchargement</string>
+    <string name="guide_drawer_right">"Basculez entre \"Téléchargement\", \"Liste de lecture\", \"Vidéo\" et \"Musique\" en cliquant sur l'onglet ou en balayant"</string>
+    <string name="guide_main_download">Tapez pour télécharger</string>
+    <string name="guide_main_swipe">Balayer depuis le bord</string>
+    <string name="guide_main_tab">Tapez pour ouvrir une nouvelle fenêtre</string>
+    <string name="guide_player_ff">Appui long pour avancer rapidement pendant la lecture</string>
+    <string name="help">Aide</string>
+    <string name="high_value_can_slow">"Une valeur élevée peut ralentir ou bloquer l'appareil."</string>
+    <string name="if_not_supported_please_turn_off">Si votre appareil ne le prend pas en charge, veuillez le supprimer dans les réglages.</string>
+    <string name="if_trouble_with_new_converter_switch_it">"Si vous rencontrez des problèmes avec le nouveau convertisseur, vous pouvez choisir l'ancien dans les paramètres."</string>
+    <string name="if_you_not_want_link_to_tubemate_click_it">"Cliquez ici si vous ne souhaitez pas lancer TubeMate lorsque vous cliquez sur un lien. Ensuite, cliquez sur 'Effacer les paramètres par défaut'."</string>
+    <string name="in_postprocessing">Post-traitement en cours</string>
+    <string name="information">Information.</string>
+    <string name="initial_page">Écran initial</string>
+    <string name="initializing_library">Initialisation de la bibliothèque.</string>
+    <string name="install">Installation</string>
+    <string name="install_it_first">"Veuillez l'installer d'abord et donner la permission lorsqu'on vous le demande."</string>
+    <string name="install_warning_notice">"Google a commencé à afficher un avertissement pour l'installation de TubeMate. TubeMate est aussi sûr qu'il l'a été.
+Veuillez simplement l'ignorer et cliquer sur Plus de détails et Installer quand même."</string>
+    <string name="internal_player">Lecteur interne</string>
+    <string name="internal_storage">Mémoire Interne</string>
+    <string name="interrupted">Interrompu</string>
+    <string name="invalid_folder">Dossier de téléchargement non valide: accédez aux paramètres et modifiez votre dossier de téléchargement.</string>
+    <string name="invalid_response_warning">"'Réponse invalide reçue' ou 'Captcha'
+
+Veuillez vous connecter à YouTube pour résoudre le problème.
+Le téléchargement rapide est désactivé automatiquement."</string>
+    <string name="it_is_modified_and_contain_virus">Les pirates ont modifié votre TubeMate. Il pourrait contenir un virus.</string>
+    <string name="kitkat_cant_access_external_storage">"Android 4.4 (KitKat) a limité l'accès à la mémoire externe (carte SD). 
+Le dossier de téléchargement est désormais en mémoire interne."</string>
+    <string name="language">Langue</string>
+    <string name="legacy_converter">"Convertisseur d'origine"</string>
+    <string name="legacy_converter_deprecated">Plus de support Legacy Converter. Passage au nouveau convertisseur.</string>
+    <string name="like_to_share_this">"J'aimerais partager cela."</string>
+    <string name="live_stream_not_support">"Le téléchargement en direct n'est pas pris en charge"</string>
+    <string name="loading">Chargement</string>
+    <string name="local_cache_has_been_cleared">Le cache local a été effacé.</string>
+    <string name="log_in_first">"Connectez-vous d'abord pour télécharger des vidéos"</string>
+    <string name="long_press_to_change_the_order">"Appuyer longuement pour changer l'ordre"</string>
+    <string name="long_press_to_multi_select">Appuyer longuement pour une sélection multiple</string>
+    <string name="mail_me_youtube_error">"Il y a eu un problème lors de l'analyse de la vidéo. 
+Voulez-vous m'envoyer des informations pour résoudre le problème?"</string>
+    <string name="max_simultaneous_downloads">Téléchargements simultanés maximum</string>
+    <string name="media_library">Médiathèque</string>
+    <string name="media_notification_channel_name">Cast</string>
+    <string name="merging_files">Fusion des fichiers</string>
+    <string name="metadata_has_been_changed">Les métadonnées ont été modifiées.</string>
+    <string name="mobile">Mobile</string>
+    <string name="move">Déplacer</string>
+    <string name="mr_button_content_description">Caster</string>
+    <string name="mr_cast_button_connected">Cast Connecté</string>
+    <string name="mr_cast_button_connecting">Cast Connexion…</string>
+    <string name="mr_cast_button_disconnected">Cast Déconnecté</string>
+    <string name="mr_cast_dialog_title_view_placeholder">Aucune information disponible</string>
+    <string name="mr_chooser_searching">"Recherche d'appareils…"</string>
+    <string name="mr_chooser_title">Caster sur</string>
+    <string name="mr_controller_album_art">"Image de l'album"</string>
+    <string name="mr_controller_casting_screen">"Diffusion de l'écran…"</string>
+    <string name="mr_controller_close_description">Fermer</string>
+    <string name="mr_controller_collapse_group">Réduire</string>
+    <string name="mr_controller_disconnect">Déconnecter</string>
+    <string name="mr_controller_expand_group">Développer</string>
+    <string name="mr_controller_no_info_available">Aucune information disponible</string>
+    <string name="mr_controller_no_media_selected">Aucun contenu multimédia sélectionné</string>
+    <string name="mr_controller_pause">Pause</string>
+    <string name="mr_controller_play">Lecture</string>
+    <string name="mr_controller_stop">Arrêt</string>
+    <string name="mr_controller_stop_casting">Arrêter la diffusion</string>
+    <string name="mr_controller_volume_slider">Curseur de volume</string>
+    <string name="mr_dialog_default_group_name">Groupe</string>
+    <string name="mr_dialog_groupable_header">Ajouter un appareil</string>
+    <string name="mr_dialog_transferable_header">"Lire sur un groupe d'appareils"</string>
+    <string name="mr_system_route_name">Système</string>
+    <string name="mr_user_route_category_name">Appareils</string>
+    <string name="network">Réseau</string>
+    <string name="network_is_not_available">"Le réseau n'est pas disponible."</string>
+    <string name="network_is_unstable">Le réseau est instable.</string>
+    <string name="new_folder">Nouveau répertoire</string>
+    <string name="new_look_and_features">Nouveaux look et fonctionnalités.</string>
+    <string name="new_playlist">Nouvelle liste de lecture</string>
+    <string name="new_version">Nouvelle version</string>
+    <string name="next">Suivant</string>
+    <string name="no">Non</string>
+    <string name="no_space_left">"Plus assez de place disponible dans votre appareil.
+Supprimez des fichiers inutilisés puis réessayez."</string>
+    <string name="normal_quality">Qualité normale</string>
+    <string name="not_set">Non définie</string>
+    <string name="not_supported">Non supporté</string>
+    <string name="not_writable">Non accessible en écriture</string>
+    <string name="notice">Attention</string>
+    <string name="notification_permission">Pour télécharger sans interruption</string>
+    <string name="notifies_download_completion_with_sound">Son à la fin du téléchargement.</string>
+    <string name="notify_with_sound">Notification sonore</string>
+    <string name="offline_home">Hors ligne</string>
+    <string name="old_versions_are_found">Des anciennes versions ont été trouvées. Il est conseillé de les supprimer.</string>
+    <string name="open_app_info">"Ouvrir les informations sur l'application"</string>
+    <string name="open_history_bookmark_by_swipe">"Balayer pour ouvrir l'historique et les favoris"</string>
+    <string name="open_history_bookmark_by_swipe_and_drawer_button">"Ouvrez l'historique en glissant vers la droite, ou en cliquant sur le bouton du tiroir"</string>
+    <string name="open_in_new_tab">Ouvrir dans un nouvel onglet</string>
+    <string name="open_media_library_by_swipe_or_download_button">Ouvrez la médiathèque en glissant vers la gauche, ou en cliquant sur le bouton de la médiathèque .</string>
+    <string name="open_website">Ouvrir le site</string>
+    <string name="parsing_playlist">Parcourir la liste de lecture</string>
+    <string name="parsing_video">Analyse de la vidéo</string>
+    <string name="pause">Pause.</string>
+    <string name="pause_all">Tout suspendre</string>
+    <string name="permissions_are_required">Les autorisations sont requises pour que TubeMate fonctionne correctement.</string>
+    <string name="play">Lecture</string>
+    <string name="play_as_music">Lire comme une musique</string>
+    <string name="play_on_page">Jouer sur la page</string>
+    <string name="player">Lecteur</string>
+    <string name="playlist">Liste de lecture</string>
+    <string name="please_change_folder">Modifiez le dossier dans les paramètres.</string>
+    <string name="please_disconnect_from_pc">"Si l'appareil est connecté à un ordinateur, déconnectez-le d'abord."</string>
+    <string name="please_feedback_if_problem_continues">Si le problème persiste, veuillez nous envoyer vos commentaires.</string>
+    <string name="please_install_slideme">Installez SlideMe, puis essayez à nouveau.</string>
+    <string name="please_reduce_speed_limit">Si votre appareil devient lent lors du téléchargement, diminuez la vitesse maximum.</string>
+    <string name="please_retry_postprocessing">SVP, réessayez le post-traitement</string>
+    <string name="please_turn_off_play_on_page">Si vous pouvez entendre mais ne pouvez pas voir la vidéo : désélectionner \"Jouer sur la page\" dans les paramètres.</string>
+    <string name="please_turn_off_wifi_only">Si vous souhaitez télécharger sur un réseau mobile, désactivez «Wi-Fi uniquement» dans les paramètres.</string>
+    <string name="please_uninstall_and_reinstall_it">Désinstallez-le et réinstallez-le.</string>
+    <string name="please_use_m4a">"Utilisez 'M4A / AAC'. C'est plus rapide et de meilleure qualité que le 'MP3'. La plupart des lecteurs mp3 prennent en charge 'M4A / AAC'.
+Utilisez uniquement «MP3» lorsque vous souhaitez le déplacer vers un ancien lecteur mp3."</string>
+    <string name="please_wait">Patientez SVP</string>
+    <string name="possible_causes">Causes possibles</string>
+    <string name="postprocessing">Traitement</string>
+    <string name="pref_add_album_art">"Ajouter une pochette d'album"</string>
+    <string name="pref_dark_theme">Utiliser le thème sombre</string>
+    <string name="pref_detect_copying_link">Détecter le lien à copier</string>
+    <string name="pref_detect_copying_link_to_clipboard">Détecte le lien copié dans le presse-papiers et affiche le bouton TubeMate. (Facebook, Instagram, etc.)</string>
+    <string name="pref_down_cap_asr_summary">Autoriser les sous-titres traduits automatiquement.</string>
+    <string name="pref_down_cap_asr_title">traduire</string>
+    <string name="pref_fix_ignore_doze_summary">"Ignorer l'optimisation de la batterie par TubeMate. 
+L'optimisation de la batterie peut empêcher le téléchargement en arrière-plan."</string>
+    <string name="pref_fix_ignore_doze_title">Optimisation de la batterie</string>
+    <string name="pref_include_dcim">"Inclure les vidéos dans le dossier de l'appareil photo"</string>
+    <string name="pref_play_on_page_desc">Désactiver si vous pouvez entendre mais ne pouvez pas voir la vidéo.</string>
+    <string name="preference_copied">\"%1$s\" copié dans le presse-papier.</string>
+    <string name="previous">Précédent</string>
+    <string name="privacy_policy">politique de confidentialité</string>
+    <string name="proxy_example_string">Ex. 123.4.5.6:1234 (la plupart des proxy pourraient ne pas fonctionner)</string>
+    <string name="proxy_settings">Paramètres de proxy (expérimental)</string>
+    <string name="recent_playlist">Liste de lecture récente</string>
+    <string name="refresh">Actualiser</string>
+    <string name="refreshing_library">Actualiser la médiathèque</string>
+    <string name="release_note">Notes de mise à jour</string>
+    <string name="reload_to_download">Veuillez vous rendre sur le site Web et cliquer à nouveau sur le bouton de téléchargement. Utilisez le même titre pour continuer.</string>
+    <string name="remove">Supprimer</string>
+    <string name="rename">Renommer</string>
+    <string name="required_for_1080">Il est nécessaire de télécharger correctement le 1080p et le MP3.</string>
+    <string name="required_permission_in_settings">"Vous devez autoriser les autorisations requises pour utiliser TubeMate.
+Cela ouvrira les informations sur l'application. Veuillez cliquer sur Autorisations et les autoriser."</string>
+    <string name="resume">Reprendre.</string>
+    <string name="resume_all">Tout reprendre</string>
+    <string name="retry_to_download">Besoin de réessayer. Veuillez cliquer à nouveau sur le bouton de téléchargement.</string>
+    <string name="retrying">Nouvel essai</string>
+    <string name="save_as_mp3_might_not_work_some_devices">"Au lieu d'être convertie, la vidéo sera enregistrée avec l'extension '.MP3'. Elle  fonctionnera sur la plupart des appareils Android, mais peut-être pas sur certains."</string>
+    <string name="save_new_playlist">Enregistrer dans une nouvelle liste de lecture</string>
+    <string name="script_not_ready_try_later">Les données YouTube ne sont pas encore chargées. Veuillez patienter et réessayer plus tard.</string>
+    <string name="sd_folder_changed">Le dossier de téléchargement de la carte SD a été modifié.</string>
+    <string name="search">Chercher</string>
+    <string name="search_menu_title">Rechercher</string>
+    <string name="select_resolution">Choisissez une résolution</string>
+    <string name="selects_language_for_youtube">"Sélectionnez la langue et l'emplacement pour YouTube"</string>
+    <string name="send_log">"Journal d'envoi"</string>
+    <string name="send_log_for_parsing">"Envoyez le fichier journal en cas de problème d'analyse de la vidéo YouTube. Nous allons résoudre le problème."</string>
+    <string name="session_is_out_of_date">La session est périmée. Le cache local va être effacé automatiquement. Essayez de nouveau ensuite.</string>
+    <string name="settings">Paramètres</string>
+    <string name="share">Partager</string>
+    <string name="show_all_media">Afficher tous les médias</string>
+    <string name="show_selected_folders">Afficher les médias des dossiers sélectionnés</string>
+    <string name="shows_offline_page_instead_of_youtube">Affiche une page hors ligne au lieu de YouTube lorsque TubeMate démarre.</string>
+    <string name="sort">Tri</string>
+    <string name="speed_limit">Vitesse maximum</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="storage">Stockage</string>
+    <string name="storage_cleanup">Nettoyage de la mémoire</string>
+    <string name="streaming_can_result_in_cost">La lecture de vidéos de haute qualité sur un réseau mobile peut entraîner des coûts excessifs.</string>
+    <string name="submit">Envoyer</string>
+    <string name="success">Réussite</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="switch_sessionless">"Une erreur de téléchargement est survenue.
+TubeMate va maintenant passer en \"mode alternatif\".
+Ce mode sera réinitialisé au redémarrage de l'application."</string>
+    <string name="tabbed_browsing">Navigation par onglets</string>
+    <string name="terms_of_service">"Conditions d'utilisation"</string>
+    <string name="there_is_no_old_versions">Aucune ancienne version installée.</string>
+    <string name="title">Titre.</string>
+    <string name="to_save_files">Enregistre les fichiers.</string>
+    <string name="to_stop_music_at_phone_call">Arrêter la musique quand le téléphone sonne.</string>
+    <string name="translation_contributors">Traducteurs</string>
+    <string name="troubleshooting">Résolution de problèmes</string>
+    <string name="try_again">Essayer à nouveau</string>
+    <string name="try_new_converter">"Essayez les nouveaux ' %1$s ' !!"</string>
+    <string name="try_other_sites">"Veuillez essayer d'autres sites."</string>
+    <string name="tubemate_must_be_used_for_private_purpose">[ATTENTION] TubeMate doit être utilisé à des fins privées uniquement. Toute utilisation commerciale ou redistribution du contenu transmis par TubeMate est strictement interdite.</string>
+    <string name="turn_off_on_quality_problem">Désactivez-le si vous avez un problème de qualité avec les fichiers MP3 convertis.</string>
+    <string name="turn_on_when_new_converter_problem">"Activez-le si vous rencontrez des problèmes avec le nouveau 'MP3 Video Converter'. Il fonctionne uniquement sur ARMv7."</string>
+    <string name="twitter_wait_warn">"En raison d'un problème avec Twitter, vous devez laisser TubeMate en tant que page Twitter ouverte et revenir après 3 minutes (1 minute sans connexion). Ensuite, le téléchargement fonctionnera.
+Voulez-vous quitter l'application maintenant et revenir plus tard?"</string>
+    <string name="type">Type</string>
+    <string name="update_consent">"Afficher/Mettre à jour le consentement de l'utilisateur"</string>
+    <string name="upgrade">Mise à jour</string>
+    <string name="use_app_dir">"Il y a un problème lors de l'utilisation du dossier partagé. Il utilisera à la place le répertoire de l'application."</string>
+    <string name="use_multiple_connections_for_one_download">"Utilise plusieurs connexions pour un téléchargement plus rapide.
+La vitesse réelle varie en fonction des conditions du réseau."</string>
+    <string name="user_interface">Interface utilisateur</string>
+    <string name="uses_internal_player">Utilise un lecteur audio et vidéo interne. Les listes de lecture utilisent toujours le lecteur interne.</string>
+    <string name="uses_kbyptes_per_sec_instead_of_kbps">"Utiliser KB/s(Kilo-octets/sec) au lieu de kbit/s (Kilo-bits/sec) pour la vitesse de téléchargement.
+Cela sera appliqué après un redémarrage"</string>
+    <string name="uses_kbytes_per_sec">Utilise Kilo-octets/sec</string>
+    <string name="v7_preference_off">DÉSACTIVÉ</string>
+    <string name="v7_preference_on">ACTIVÉ</string>
+    <string name="video">Vidéo</string>
+    <string name="video_folder">Dossier vidéo</string>
+    <string name="video_has_captions">Cette vidéo comporte des sous-titres.</string>
+    <string name="video_in_audioplay">La vidéo ajoutée à la liste de lecture audio sera lu comme une musique.</string>
+    <string name="video_is_downloaded_in_internal_storage">La vidéo est téléchargée dans la mémoire interne.</string>
+    <string name="video_is_not_accessible">"La vidéo n'est pas accessible."</string>
+    <string name="w_continue">Continuer</string>
+    <string name="warning_cap">Attention</string>
+    <string name="webview_not_found">"TubeMate ne peut pas démarrer car votre téléphone est peut-être en train de mettre à jour le navigateur Chrome ou WebView en ce moment.
+Veuillez redémarrer l'application plus tard."</string>
+    <string name="wifi_only">Wi-Fi exclusif</string>
+    <string name="x_is_enabled">"' %1$s ' est activé."</string>
+    <string name="yes">Oui</string>
+    <string name="yesterday">Hier</string>
+    <string name="you_can_try_other_converter">"Vous pouvez essayer d'autres convertisseurs MP3."</string>
+    <string name="you_need_to_upgrade">Une mise à jour est nécessaire</string>
+    <string name="youtube_caption_on">Pendant la diffusion des publicités, les sous-titres ne peuvent pas être téléchargés. Veuillez réessayer.</string>
+    <string name="youtube_mobile_has_crashed">Le site mobile de YouTube est planté. Veuillez utiliser le site web de YouTube.</string>
+    <string name="youtube_settings">Paramètres YouTube</string>
+    <string name="yt_js_change">"YouTube a apporté quelques modifications. Veuillez redémarrer l'application ou l'essayer plus tard."</string>
+    <string name="yt_login_age">"Cette vidéo est soumise à une limite d'âge.
+Connectez-vous à YouTube avec un compte autorisé à regarder les vidéos soumises à une limite d'âge, puis réessayez."</string>
+    <string name="yt_login_bot">"YouTube vous demande de confirmer que vous n'êtes pas un robot. Cela peut arriver lorsque vous utilisez un VPN ou un réseau partagé.
+Connectez-vous à YouTube ou désactivez le VPN, puis réessayez."</string>
+    <string name="yt_login_ip_restricted">"Échec répété du chargement de la vidéo.
+Votre adresse IP est peut-être temporairement restreinte par Google. Veuillez patienter jusqu'à la levée de la restriction ou réessayer sur un autre réseau (changez de Wi-Fi/données mobiles ou désactivez le VPN).
+(Pour les vidéos soumises à une limite d'âge ou réservées aux membres, vérifiez également que votre compte y a accès.)"</string>
+    <string name="yt_login_membership">"Cette vidéo est réservée aux membres de la chaîne.
+Connectez-vous à YouTube avec un compte abonné à cette chaîne, puis réessayez."</string>
+    <string name="yt_login_session_failed">"Vous êtes connecté, mais les informations de cette vidéo n'ont pas pu être récupérées avec votre compte.
+Attendez la fin du chargement de la page, puis réessayez."</string>
+    <string name="yt_reload">"La page YouTube n'a peut-être pas été chargée correctement. Elle va se recharger. Veuillez réessayer."</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="context_menu_item_size">44.0dip</dimen>
+    <dimen name="design_fab_size_mini">54.0dip</dimen>
+    <dimen name="design_fab_size_normal">64.0dip</dimen>
+    <dimen name="fab_margin_bottom">88.0dip</dimen>
+    <dimen name="fab_margin_right">16.0dip</dimen>
+    <dimen name="player_button_margin">16.0dip</dimen>
+    <dimen name="big_cta_font_size">20.0sp</dimen>
+    <dimen name="cta_font_size">18.0sp</dimen>
+</resources>

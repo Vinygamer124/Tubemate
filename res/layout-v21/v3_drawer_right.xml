@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.navigation.NavigationView android:layout_gravity="end" android:id="@id/main_drawer_right" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/drawer_margin_right"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:id="@id/drawer_tab_layout" android:background="@color/colorPrimary" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="5.0dip">
+                <Button android:id="@id/drawer_tab_guide" android:visibility="invisible" android:layout_width="200.0dip" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+                <com.google.android.material.tabs.TabLayout android:id="@id/drawer_tab" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/button_medium" android:layout_alignParentLeft="true" app:tabGravity="fill" app:tabMaxWidth="0.0dip" app:tabMode="fixed" />
+                <ImageView android:id="@id/drawer_more" android:padding="@dimen/abc_control_padding_material" android:layout_width="@dimen/action_bar_icon_size" android:layout_height="@dimen/action_bar_icon_size" android:src="@drawable/ic_menu_more_default" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <androidx.viewpager.widget.ViewPager android:id="@id/drawer_viewpager2" android:layout_width="fill_parent" android:layout_height="0.0px" android:layout_weight="1.0" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:gravity="right" android:id="@id/drawer_context_grid" android:background="@color/colorPrimaryLight" android:visibility="gone" android:layout_width="240.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:cacheColorHint="@android:color/transparent" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:elevation="20.0dip" />
+    </RelativeLayout>
+</com.google.android.material.navigation.NavigationView>

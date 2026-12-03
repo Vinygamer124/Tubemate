@@ -1,0 +1,55 @@
+.class public final Ldevian/tubemate/v3/q/rd;
+.super Loj/u;
+.source "SourceFile"
+
+# interfaces
+.implements Lnj/l;
+
+
+# static fields
+.field public static final b3:Ldevian/tubemate/v3/q/rd;
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Ldevian/tubemate/v3/q/rd;
+
+    invoke-direct {v0}, Ldevian/tubemate/v3/q/rd;-><init>()V
+
+    sput-object v0, Ldevian/tubemate/v3/q/rd;->b3:Ldevian/tubemate/v3/q/rd;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-direct {p0, v0}, Loj/u;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Landroid/telephony/CellIdentityWcdma;
+
+    .line 2
+    .line 3
+    invoke-static {p1}, La7/b1;->a(Landroid/telephony/CellIdentityWcdma;)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method

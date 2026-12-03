@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="initial_page_choice">
+        <item>Última página visitada</item>
+        <item>Youtube</item>
+        <item>Lista de sites</item>
+    </string-array>
+</resources>

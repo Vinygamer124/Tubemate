@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>x 0,25</item>
+        <item>x 0,5</item>
+        <item>x 0,75</item>
+        <item>Normal</item>
+        <item>x 1,25</item>
+        <item>x 1,5</item>
+        <item>x 2</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>Dernière page visitée</item>
+        <item>YouTube</item>
+        <item>Liste des sites</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>Par nom (Croissant)</item>
+        <item>Par nom (Décroissant)</item>
+        <item>Par heure (Croissante)</item>
+        <item>Par heure (Décroissante)</item>
+        <item>Par taille (Croissante)</item>
+        <item>Par taille (Décroissante)</item>
+        <item>"Suivant l'état (Mis en pause en premier)"</item>
+    </string-array>
+</resources>

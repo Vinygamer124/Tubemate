@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/Theme.AppCompat.DayNight" android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:padding="8.0dip" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_margin="2.0dip" android:src="@drawable/site_naver" android:scaleType="centerCrop" android:layout_alignParentTop="true" />
+    <TextView android:textSize="16.0dip" android:gravity="center_vertical" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="4.0dip" android:text="TEST" android:singleLine="true" android:layout_toLeftOf="@id/delete" android:layout_toRightOf="@id/icon" android:layout_alignTop="@id/icon" />
+    <TextView android:textSize="14.0dip" android:textColor="#ffaaaaaa" android:id="@id/desc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginBottom="4.0dip" android:text="TextView" android:singleLine="true" android:layout_toLeftOf="@id/delete" android:layout_toRightOf="@id/icon" android:layout_alignBottom="@id/icon" />
+    <ImageView android:id="@id/delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="4.0dip" android:src="@drawable/trash_grey" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

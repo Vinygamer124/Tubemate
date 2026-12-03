@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25-fach</item>
+        <item>0,5-fach</item>
+        <item>0,75-fach</item>
+        <item>Standard</item>
+        <item>1,25-fach</item>
+        <item>1,5-fach</item>
+        <item>2-fach</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>Zuletzt besuchte Seite</item>
+        <item>Youtube</item>
+        <item>Websiteliste</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>Nach Namen (Aufsteigend)</item>
+        <item>Nach Namen (Absteigend)</item>
+        <item>Nach Länge (Aufsteigend)</item>
+        <item>Nach Länge (Absteigend)</item>
+        <item>Nach Größe (Aufsteigend)</item>
+        <item>Nach Größe (Absteigend)</item>
+        <item>Nach Status (Pausierte zuerst)</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="300.0dip" android:minHeight="600.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/TextAppearance.AppCompat.Title" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/directory_chooser_default_margin" android:text="@string/choose_folders" />
+    <RadioGroup android:id="@id/radio_option" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/directory_chooser_default_margin" android:layout_marginRight="@dimen/directory_chooser_default_margin">
+        <RadioButton android:textAppearance="@style/Base.TextAppearance.AppCompat.Menu" android:id="@id/radio_select_disable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/disable_selection" />
+        <RadioButton android:textAppearance="@style/Base.TextAppearance.AppCompat.Menu" android:id="@id/radio_select_enable" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enable_selection" />
+    </RadioGroup>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/layout_select" android:background="#ffeeeeee" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginLeft="@dimen/directory_chooser_fab_margin" android:layout_marginRight="@dimen/directory_chooser_fab_margin" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:name="com.springwalk.util.directorychooser.MultipleFolderChooserFragment" android:id="@id/list" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="end|bottom|center" android:id="@id/fab_add_folder" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/directory_chooser_fab_margin" android:src="@drawable/ic_add_black_24dp" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <Button android:layout_gravity="right" android:id="@id/button_ok" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/directory_chooser_default_margin" android:text="@android:string/ok" />
+</LinearLayout>

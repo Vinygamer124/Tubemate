@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="initial_page_choice">
+        <item>Huling Bisita na Pahina</item>
+        <item>YouTube</item>
+        <item>Listahan ng site</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>Sa pamamagitan ng Pangalan (Pataas)</item>
+        <item>Sa pamamagitan ng Pangalan (pababang)</item>
+        <item>Sa pamamagitan ng Oras (Pataas)</item>
+        <item>Sa pamamagitan ng Oras (pababang)</item>
+        <item>Sa pamamagitan ng Sukat (Pataas)</item>
+        <item>Sa pamamagitan ng Sukat (pababang)</item>
+        <item>Sa pamamagitan ng Katayuan (Naka-pause First)</item>
+    </string-array>
+</resources>

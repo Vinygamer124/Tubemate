@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/app_name" android:key="top" />
+    <PreferenceCategory android:title="@string/basics">
+        <PreferenceScreen android:title="@string/video_folder" android:key="pref_folder" android:dialogTitle="@string/video_folder" />
+        <PreferenceScreen android:title="@string/audio_folder" android:key="pref_folder_audio" android:dialogTitle="@string/audio_folder" />
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/advanced">
+        <PreferenceScreen android:title="@string/download">
+            <PreferenceCategory android:title="@string/download">
+                <SwitchPreference android:title="@string/fast_download" android:key="pref_down_fast" android:summary="@string/use_multiple_connections_for_one_download" android:defaultValue="true" />
+                <ListPreference android:entries="@array/num_conn_wifi" android:title="@string/connections_on_wifi" android:key="pref_down_conn_wifi" android:defaultValue="4" android:entryValues="@array/num_conn_wifi" />
+                <ListPreference android:entries="@array/num_conn_mobile" android:title="@string/connections_on_mobile" android:key="pref_down_conn_mobile" android:defaultValue="2" android:entryValues="@array/num_conn_mobile" />
+                <ListPreference android:entries="@array/max_down" android:title="@string/max_simultaneous_downloads" android:key="pref_max_down" android:defaultValue="2" android:entryValues="@array/max_down" />
+                <SwitchPreference android:title="@string/notify_with_sound" android:key="pref_ui_noti_sound" android:summary="@string/notifies_download_completion_with_sound" android:defaultValue="false" />
+                <SwitchPreference android:title="@string/download_8k" android:key="pref_down_8k" android:summary="@string/download_8k_desc" android:defaultValue="false" />
+            </PreferenceCategory>
+            <PreferenceCategory android:title="@string/network">
+                <SwitchPreference android:title="@string/wifi_only" android:key="pref_down_wifi" android:summary="@string/downloads_videos_over_wifi_only" android:defaultValue="false" />
+                <ListPreference android:entries="@array/speed_limit_name" android:title="@string/speed_limit" android:key="pref_speed_limit" android:summary="@string/please_reduce_speed_limit" android:defaultValue="100" android:entryValues="@array/speed_limit_val" />
+            </PreferenceCategory>
+            <PreferenceCategory android:title="@string/captions">
+                <SwitchPreference android:title="@string/download_captions" android:key="pref_down_cap" android:summary="@string/download_available_captions" android:defaultValue="true" />
+                <SwitchPreference android:title="@string/pref_down_cap_asr_title" android:key="pref_down_cap_asr" android:summary="@string/pref_down_cap_asr_summary" android:defaultValue="false" />
+                <ListPreference android:entries="@array/language" android:title="@string/default_caption_language" android:key="pref_down_cap_l" android:entryValues="@array/language_values" />
+            </PreferenceCategory>
+        </PreferenceScreen>
+        <PreferenceScreen android:title="@string/convert">
+            <PreferenceCategory android:title="@string/convert">
+                <SwitchPreference android:title="@string/mp3_video_converter" android:key="pref_excv2" android:summary="@string/converter_enables_1080p_and_audio" android:defaultValue="true" />
+                <SwitchPreference android:title="@string/faster_mp3_encoder" android:key="pref_mc_mp3_shine" android:summary="@string/turn_off_on_quality_problem" android:defaultValue="false" />
+            </PreferenceCategory>
+        </PreferenceScreen>
+        <PreferenceScreen android:title="@string/user_interface">
+            <PreferenceCategory android:title="@string/user_interface">
+                <SwitchPreference android:title="@string/pref_dark_theme" android:key="pref_dark_theme" android:defaultValue="false" />
+                <ListPreference android:entries="@array/initial_page_choice" android:title="@string/initial_page" android:key="pref_initial_page" android:entryValues="@array/initial_page_choice_val" />
+                <SwitchPreference android:title="@string/pref_use_tinge_player_title" android:key="pref_use_tinge_player" android:summary="@string/pref_use_tinge_player_summary_not_installed" android:defaultValue="true" />
+                <SwitchPreference android:title="@string/internal_player" android:key="pref_player_internal" android:summary="@string/uses_internal_player" android:defaultValue="true" />
+                <ListPreference android:entries="@array/tm_lang" android:title="@string/language" android:key="pref_ui_lang" android:entryValues="@array/tm_lang_values" />
+                <SwitchPreference android:title="@string/pref_include_dcim" android:key="pref_include_dcim" android:defaultValue="false" />
+                <SwitchPreference android:title="@string/pref_detect_copying_link" android:key="l.clipboard" android:summary="@string/pref_detect_copying_link_to_clipboard" android:defaultValue="true" />
+                <PreferenceScreen android:title="@string/youtube_settings" android:key="pref_ui_youtube" android:summary="@string/selects_language_for_youtube" />
+                <SwitchPreference android:title="@string/uses_kbytes_per_sec" android:key="pref_KBps" android:summary="@string/uses_kbyptes_per_sec_instead_of_kbps" android:defaultValue="false" />
+                <SwitchPreference android:key="pref_clip_noti" android:summary="@string/disable_clip_noti" android:defaultValue="false" />
+            </PreferenceCategory>
+        </PreferenceScreen>
+        <PreferenceScreen android:title="@string/troubleshooting">
+            <PreferenceCategory android:title="@string/troubleshooting">
+                <PreferenceScreen android:title="@string/clear_local_cache" android:key="pref_fix_cache" android:summary="@string/clearing_local_cache_could_solve_the_problem" />
+                <SwitchPreference android:title="@string/send_log" android:key="pref_send_log" android:summary="@string/send_log_for_parsing" android:defaultValue="false" />
+                <PreferenceScreen android:title="@string/storage_cleanup" android:key="pref_fix_temp" android:summary="@string/delete_unused_image_files" />
+                <PreferenceScreen android:title="@string/pref_fix_ignore_doze_title" android:key="pref_fix_ignore_doze" android:summary="@string/pref_fix_ignore_doze_summary">
+                    <intent android:action="android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS" />
+                </PreferenceScreen>
+                <SwitchPreference android:title="@string/play_on_page" android:key="pref_play_on_page" android:summary="@string/pref_play_on_page_desc" android:defaultValue="true" />
+                <PreferenceScreen android:title="@string/clear_default_app" android:key="pref_fix_default" android:summary="@string/if_you_not_want_link_to_tubemate_click_it" />
+                <PreferenceScreen android:title="@string/connection">
+                    <PreferenceCategory android:title="@string/connection">
+                        <EditTextPreference android:title="@string/proxy_settings" android:key="pref_conn_proxy" />
+                    </PreferenceCategory>
+                </PreferenceScreen>
+                <PreferenceScreen android:title="YouTube Player" android:key="pref_yt_jsid" />
+                <PreferenceScreen android:title="Outlogic GUID" android:key="pref_guid" />
+                <PreferenceScreen android:title="Umlaut GUID" android:key="pref_um_guid" />
+            </PreferenceCategory>
+        </PreferenceScreen>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/information">
+        <PreferenceScreen android:title="@string/check_for_updates" android:key="pref_info_update" />
+        <PreferenceScreen android:title="@string/release_note" android:key="pref_info_release" />
+        <PreferenceScreen android:title="@string/feedback" android:key="pref_info_contact" />
+        <PreferenceScreen android:title="@string/privacy_policy" android:key="pref_policy" />
+        <PreferenceScreen android:title="@string/update_consent" android:key="pref_update_csnt" />
+    </PreferenceCategory>
+</PreferenceScreen>

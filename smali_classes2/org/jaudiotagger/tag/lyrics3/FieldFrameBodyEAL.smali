@@ -1,0 +1,132 @@
+.class public Lorg/jaudiotagger/tag/lyrics3/FieldFrameBodyEAL;
+.super Lorg/jaudiotagger/tag/lyrics3/AbstractLyrics3v2FieldFrameBody;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lorg/jaudiotagger/tag/lyrics3/AbstractLyrics3v2FieldFrameBody;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
+
+    .line 3
+    invoke-direct {p0}, Lorg/jaudiotagger/tag/lyrics3/AbstractLyrics3v2FieldFrameBody;-><init>()V
+
+    const-string v0, "Album"
+
+    .line 4
+    invoke-virtual {p0, v0, p1}, Lorg/jaudiotagger/tag/id3/AbstractTagFrameBody;->setObjectValue(Ljava/lang/String;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/nio/ByteBuffer;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lorg/jaudiotagger/tag/InvalidTagException;
+        }
+    .end annotation
+
+    .line 5
+    invoke-direct {p0}, Lorg/jaudiotagger/tag/lyrics3/AbstractLyrics3v2FieldFrameBody;-><init>()V
+
+    .line 6
+    invoke-virtual {p0, p1}, Lorg/jaudiotagger/tag/lyrics3/AbstractLyrics3v2FieldFrameBody;->read(Ljava/nio/ByteBuffer;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Lorg/jaudiotagger/tag/lyrics3/FieldFrameBodyEAL;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0, p1}, Lorg/jaudiotagger/tag/lyrics3/AbstractLyrics3v2FieldFrameBody;-><init>(Lorg/jaudiotagger/tag/lyrics3/AbstractLyrics3v2FieldFrameBody;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAlbum()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string v0, "Album"
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0}, Lorg/jaudiotagger/tag/id3/AbstractTagFrameBody;->getObjectValue(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Ljava/lang/String;
+
+    .line 8
+    .line 9
+    return-object v0
+.end method
+
+.method public getIdentifier()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "EAL"
+
+    return-object v0
+.end method
+
+.method public setAlbum(Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "Album"
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, v0, p1}, Lorg/jaudiotagger/tag/id3/AbstractTagFrameBody;->setObjectValue(Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method protected setupObjectList()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lorg/jaudiotagger/tag/id3/AbstractTagFrameBody;->objectList:Ljava/util/ArrayList;
+
+    .line 2
+    .line 3
+    new-instance v1, Lorg/jaudiotagger/tag/datatype/StringSizeTerminated;
+
+    .line 4
+    .line 5
+    const-string v2, "Album"
+
+    .line 6
+    .line 7
+    invoke-direct {v1, v2, p0}, Lorg/jaudiotagger/tag/datatype/StringSizeTerminated;-><init>(Ljava/lang/String;Lorg/jaudiotagger/tag/id3/AbstractTagFrameBody;)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method

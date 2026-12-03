@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/main_ad_layout" layout="@layout/v3_main_contents" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/main_overlay" android:background="@color/dark_transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <include android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/v3_fab" />
+    <RelativeLayout android:id="@id/main_layout_video" android:background="@color/black" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/main_player_layout_video" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/main_ad_layout" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/main_ad_layout" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+    <androidx.recyclerview.widget.RecyclerView android:gravity="right" android:id="@id/main_context_grid" android:background="@color/colorPrimaryLight" android:visibility="gone" android:layout_width="240.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_large" android:cacheColorHint="@android:color/transparent" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

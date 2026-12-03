@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:theme="@style/Theme.AppCompat.DayNight" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/playlist_back" android:padding="@dimen/margin_large" android:visibility="gone" android:layout_width="@dimen/button_medium" android:layout_height="@dimen/button_medium" android:src="@drawable/ic_arrow_left_grey" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginStart="5.0dip">
+        <ImageView android:layout_width="64.0dip" android:layout_height="64.0dip" android:src="@drawable/ic_playlist_frame" />
+        <ImageView android:id="@id/playlist_image" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:src="@drawable/ic_audio_file" android:scaleType="centerCrop" android:layout_marginStart="10.0dip" />
+        <ImageView android:layout_gravity="center" android:id="@id/playlist_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-8.0dip" android:layout_marginTop="-8.0dip" android:src="@drawable/video_min" android:layout_alignLeft="@id/playlist_image" android:layout_alignTop="@id/playlist_image" />
+    </RelativeLayout>
+    <TextView android:textAppearance="@style/TextAppearance.AppCompat.Medium" android:layout_gravity="center_vertical" android:id="@id/playlist_title" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="Playlist 1" android:layout_weight="1.0" android:layout_marginEnd="5.0dip" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/playlist_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_play_grey" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/playlist_more" android:layout_width="40.0dip" android:layout_height="34.0dip" android:src="@drawable/ic_menu_more_dark" />
+</LinearLayout>

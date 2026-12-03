@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:theme="@style/Theme.AppCompat.DayNight" android:gravity="center_vertical" android:orientation="horizontal" android:background="?android:selectableItemBackground" android:padding="@dimen/margin_min" android:paddingLeft="@dimen/margin_large" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/toolbar_grid_icons" android:padding="@dimen/margin_large" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/context_menu_item_size" />
+    <TextView android:textSize="@dimen/text_large" android:gravity="center|left" android:id="@id/toolbar_grid_text" android:paddingLeft="@dimen/margin_large" android:layout_width="wrap_content" android:layout_height="@dimen/context_menu_item_size" android:layout_marginRight="@dimen/padding_two_medium_button" android:text="Play" android:maxLines="2" />
+    <androidx.appcompat.widget.SwitchCompat android:gravity="center|right" android:id="@id/toolbar_grid_switch" android:background="?android:selectableItemBackground" android:padding="@dimen/margin_min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin_normal" android:layout_alignParentRight="true" />
+</RelativeLayout>

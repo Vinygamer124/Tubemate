@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>TubeMate</title>
+</head>
+<style type="text/css">
+	html, body {
+			width: 100%;
+	    height: 100%;
+	}
+
+	html {
+	    display: table;
+	}
+
+	body {
+	    display: table-cell;
+	    vertical-align: top;
+	    text-align: center;
+	    padding-top: 20px;
+	    margin: 0px auto;
+	}
+	center {
+		height: 100%;
+	}
+	table {
+		width:90%;
+	}
+	DIV.outbox {
+		width:110px;
+		height:120px;
+		text-align:center;
+		float: left;
+		margin: 4px;
+		background: #F3EFEF;
+		display:table;
+	}
+	DIV.inbox {
+		display:table-cell;
+		vertical-align: middle;
+	}
+
+	.content {
+		text-align:center;
+		margin-left: 4px;
+		display: flex;
+  		flex-wrap: wrap;
+		justify-content: center; /* or space-around */
+	}
+
+	a {
+		text-decoration: none;
+		font-family: sans-serif;
+	}
+	img {
+		width: 48px;
+	}
+</style>
+<script language="javascript">
+function remove(id) {
+	var elem = document.getElementById(id);
+	return elem.parentNode.removeChild(elem);
+}
+
+function add(id, link, imgurl, title, idx){
+	var content = document.getElementById('content');
+ 	var node = document.createElement("DIV");
+ 	node.id = id;
+ 	node.className = 'outbox';
+ 	node.innerHTML = '<DIV class="inbox"><a href="'+link+'"><img src="'+imgurl+'"><BR/>'+title+'</a></DIV>';
+ 	if(idx==-1)
+ 		content.appendChild(node);
+ 	else
+ 		content.insertBefore(node, content.children[0]);
+}
+
+function getParameterByName(name, url) {
+    if (!url) {
+      url = window.location.href;
+    }
+    name = name.replace(/[\[\]]/g, "\\$&");
+    var regex = new RegExp("[?&]" + name + "(=([^&#]*)|&|#|$)"),
+        results = regex.exec(url);
+    if (!results) return null;
+    if (!results[2]) return '';
+    return decodeURIComponent(results[2].replace(/\+/g, " "));
+}
+
+function init(){
+	if(getParameterByName('xyt') == null)
+		add('youtube', 'http://m.youtube.com', 'site_youtube.png', 'YouTube', -1);
+		add('facebook', 'http://www.facebook.com', 'site_facebook.png', 'Facebook', -1);
+		add('instagram', 'https://www.instagram.com', 'site_instagram.png', 'Instagram', -1);
+		add('x', 'https://x.com', 'site_x.png', 'X', -1);
+		add('threads', 'https://www.threads.com', 'site_threads.png', 'Threads', -1);
+		add('twitch', 'https://www.twitch.tv/directory', 'site_twitch.png', 'Twitch', -1);
+		add('chzzk', 'https://chzzk.naver.com/', 'site_chzzk.png', '치지직', -1);
+		add('reddit', 'https://www.reddit.com/', 'site_reddit.png', 'Reddit', -1);
+		add('soop', 'https://www.sooplive.com/', 'site_soop.png', 'SOOP', -1);
+		add('bluesky', 'https://bsky.app/', 'site_bluesky.png', 'Bluesky', -1);
+		add('tiktok', 'https://www.tiktok.com/foryou', 'site_tiktok.png', 'TikTok', -1);
+		add('suno', 'https://suno.com/explore', 'site_suno.png', 'Suno', -1);
+		add('dailymotion', 'http://www.dailymotion.com', 'site_dailymotion.png', 'DailyMotion', -1);
+		if(getParameterByName('xvm') == null)
+			add('vimeo', 'http://vimeo.com/watch', 'site_vimeo.png', 'Vimeo', -1);
+		add('youku', 'http://www.youku.com', 'site_youku.png', 'YouKu', -1);
+		add('mgtv', 'https://glb.m.mgtv.com', 'site_mgtv.ico', 'Mango TV', -1);
+		add('google', 'http://www.google.com/webhp?tbm=vid', 'site_google.png', 'Google', -1);
+		add('soundcloud', 'https://soundcloud.com', 'site_soundcloud.jpg', 'SoundCloud', -1);
+		add('smule', 'https://smule.com', 'site_smule.png', 'Smule', -1);
+		add('sonyliv', 'https://sonyliv.com', 'site_sonyliv.png', 'SonyLiv', -1);
+	<!--For test-->
+}
+
+</script>
+</style>
+<body onload='init()'>
+<DIV id='content' class='content'>
+</DIV>
+</body>
+</html>

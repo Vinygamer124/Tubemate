@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>۰٫۲۵ برابر</item>
+        <item>۰٫۵ برابر</item>
+        <item>۰٫۷۵ برابر</item>
+        <item>عادی</item>
+        <item>۱٫۲۵ برابر</item>
+        <item>۱٫۵ برابر</item>
+        <item>۲ برابر</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>آخرین صفحه بازدید شده</item>
+        <item>یوتیوب</item>
+        <item>لیست سایت</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>حسب نام (صعودی)</item>
+        <item>حسب نام (نزولی)</item>
+        <item>حسب زمان (صعودی)</item>
+        <item>حسب زمان (نزولی)</item>
+        <item>حسب حجم (صعودی)</item>
+        <item>حسب حجم (نزولی)</item>
+        <item>حسب وضعیت (اول مکث شده‎ها)</item>
+    </string-array>
+</resources>

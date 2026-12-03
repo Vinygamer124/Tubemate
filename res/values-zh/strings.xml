@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="block_autoplay">阻止自动播放</string>
+    <string name="cast_alternative_resolution">Chromecast不支持此功能。它将以%s播放。</string>
+    <string name="cast_connecting">正在连接Chromecast ...</string>
+    <string name="cast_error_warning">Chromecast出了点问题。请再试一次。</string>
+    <string name="cast_play_service_update">要使用Chromecast功能，您需要更新Google Play服务。如果您不需要，只需点击“继续”即可。</string>
+    <string name="close_current_window">你想关闭当前窗口吗？</string>
+    <string name="com_copyright_not_supported_us">不再支持音乐下载。阅读http://bit.ly/2gNYq6l</string>
+    <string name="copy_link_url">复制链接地址</string>
+    <string name="create">创建</string>
+    <string name="dnlist_play_music">作为音乐播放</string>
+    <string name="dont_forget_back_to_mobile">分析完成。不要忘记您处于桌面模式。</string>
+    <string name="download_options">下载选项</string>
+    <string name="enqueue_download">入队以后下载</string>
+    <string name="enqueue_only_guide">如果您选择仅排队，则不会立即开始下载。您可以稍后通过菜单中的“恢复”或“恢复全部”开始下载。</string>
+    <string name="guide_download_resolution">选择下载选项</string>
+    <string name="guide_download_swipe">向左滑动即可检查下载</string>
+    <string name="guide_drawer_right">通过单击选项卡或滑动切换下载，播放列表，视频和音乐</string>
+    <string name="guide_main_download">点按下载</string>
+    <string name="guide_main_swipe">从边缘滑动</string>
+    <string name="guide_main_tab">点按即可打开一个新窗口</string>
+    <string name="guide_player_ff">在比赛期间长按快进</string>
+    <string name="initial_page">初始屏幕</string>
+    <string name="open_history_bookmark_by_swipe">通过滑动打开历史记录和书签</string>
+    <string name="open_in_new_tab">在新标签页中打开</string>
+    <string name="pref_add_album_art">添加专辑封面</string>
+    <string name="pref_dark_theme">使用黑暗主题</string>
+    <string name="pref_detect_copying_link">检测复制链接</string>
+    <string name="pref_detect_copying_link_to_clipboard">检测复制链接到剪贴板并显示TubeMate按钮。 （Facebook，Instagram等）</string>
+    <string name="pref_include_dcim">在相机文件夹中包含视频</string>
+    <string name="recent_playlist">最近的播放列表</string>
+    <string name="save_new_playlist">保存为新的播放列表</string>
+    <string name="send_log">发送日志</string>
+    <string name="send_log_for_parsing">解析YouTube视频时遇到任何问题，请发送日志文件。我们将解决这个问题。</string>
+    <string name="show_all_media">显示所有媒体</string>
+    <string name="show_selected_folders">显示所选文件夹中的媒体</string>
+    <string name="video_in_audioplay">添加到音频播放列表的视频将作为音频播放。</string>
+    <string name="w_continue">继续</string>
+</resources>

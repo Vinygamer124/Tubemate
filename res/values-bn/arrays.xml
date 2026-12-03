@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>০.২৫x</item>
+        <item>০.৫x</item>
+        <item>০.৭৫x</item>
+        <item>স্বাভাবিক</item>
+        <item>১.২৫x</item>
+        <item>১.৫x</item>
+        <item>২x</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>সর্বশেষ পরিদর্শন পাতা</item>
+        <item>ইউটিউব</item>
+        <item>সাইট তালিকা</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>নাম অনুসারে (ঊর্ধ্বমুখী)</item>
+        <item>নাম অনুসারে (নিম্নমুখী)</item>
+        <item>সময় অনুসারে (ঊর্ধ্বমুখী)</item>
+        <item>সময় অনুসারে (নিম্নমুখী)</item>
+        <item>সাইজ অনুসারে (ঊর্ধ্বমুখী)</item>
+        <item>সাইজ অনুসারে (নিম্নমুখী)</item>
+        <item>স্টাস্টাস অনুসারে (থামানো প্রথম)</item>
+    </string-array>
+</resources>

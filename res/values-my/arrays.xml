@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>၀.၂၅ ဆ</item>
+        <item>၀.၅ ဆ</item>
+        <item>၀.၇၅ ဆ</item>
+        <item>ပုံမှန်</item>
+        <item>၁.၂၅ ဆ</item>
+        <item>၁.၅ ဆ</item>
+        <item>၂ ဆ</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>နောက်ဆုံး Visited စာမျက်နှာ</item>
+        <item>YouTube ကို</item>
+        <item>ဆိုက်ကိုစာရင်း</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>အမည္အလိုက္ (အထက္မွေအာက္)</item>
+        <item>အမည္အလိုက္ (ေအာက္မွအထက္)</item>
+        <item>အခ်ိန္အလိုက္ (အထက္မွေအာက္)</item>
+        <item>အခ်ိန္အလိုက္ (ေအာက္မွအထက္)</item>
+        <item>အရြယ္အစားအလိုက္ (အထက္မွေအာက္)</item>
+        <item>အရြယ္အစားအလိုက္ (ေအာက္မွအထက္)</item>
+        <item>တင္ျပမႈအလိုက္ (ရပ္ဆိုင္းမႈမွ)</item>
+    </string-array>
+</resources>

@@ -1,0 +1,48 @@
+.class public abstract Lbj/t;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public static final a(Ljava/lang/Throwable;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lbj/s$b;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Lbj/s$b;-><init>(Ljava/lang/Throwable;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static final b(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    instance-of v0, p0, Lbj/s$b;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    return-void
+
+    .line 6
+    :cond_0
+    check-cast p0, Lbj/s$b;
+
+    .line 7
+    .line 8
+    iget-object p0, p0, Lbj/s$b;->a:Ljava/lang/Throwable;
+
+    .line 9
+    .line 10
+    throw p0
+.end method

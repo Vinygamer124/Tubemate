@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ad_or_no_cc">"Please try again.
+An ad may be playing, or this video is not supported without captions."</string>
+    <string name="add_folder">Magdagdag ng folder</string>
+    <string name="add_to_bookmarks">Idagdag sa mga bookmark</string>
+    <string name="add_to_playlist">Idagdag sa Playlist</string>
+    <string name="added_to_bookmarks">Idinagdag sa mga bookmark.</string>
+    <string name="adding_files_in_x">"Pagdaragdag ng mga video file sa ' %1$s ' sa library."</string>
+    <string name="adfree_location_req">"Kailangan mong payagan ang pahintulot sa lokasyon na gumamit ng bersyon na walang Ad.
+Payagan ito sa Mga Setting."</string>
+    <string name="advanced">advanced</string>
+    <string name="agree">sumang-ayon</string>
+    <string name="album">album</string>
+    <string name="all_file_access">"Pagkatapos ng pag-update ng Android SDK, kailangan ng TubeMate ng \"lahat ng access sa file\" upang mag-download ng mga file sa lokasyong naa-access ng user. (Huwag mag-alala, pinamamahalaan lang ng TubeMate ang mga kaugnay na file.)
+
+Sa susunod na screen, mangyaring mag-scroll pababa upang mahanap ang TubeMate at payagan ito."</string>
+    <string name="all_file_access_s">Para mag-download ng mga file sa naa-access na folder.</string>
+    <string name="all_playlist">Lahat ng playlist</string>
+    <string name="already_exist">Ay mayroon na.</string>
+    <string name="artist">Artista</string>
+    <string name="ask_cal_user">Nakatira ka ba sa California?</string>
+    <string name="audio">Tunog</string>
+    <string name="audio_folder">folder Audio</string>
+    <string name="background">Background</string>
+    <string name="basics">Mga Pangunahing Kaalaman</string>
+    <string name="block_autoplay">I-block ang Autoplay</string>
+    <string name="browsing_history">kasaysayan sa pag-browse</string>
+    <string name="can_not_play">Hindi ma-play</string>
+    <string name="canceled">kinansela</string>
+    <string name="captions">caption</string>
+    <string name="cast_alternative_resolution">Hindi ito sinusuportahan sa Chromecast. I-play ito sa %s .</string>
+    <string name="cast_connecting">Kumokonekta sa Chromecast ...</string>
+    <string name="cast_error_warning">May nagkamali sa Chromecast. Pakisubukang muli.</string>
+    <string name="cast_play_service_update">"Upang magamit ang tampok na Chromecast, kailangan mong i-update ang Mga Serbisyo ng Google Play. Kung hindi mo ito kailangan, i-click lamang ang 'Magpatuloy'."</string>
+    <string name="check_for_updates">Tumingin ng mga update</string>
+    <string name="check_gallery">Pakitingnan ang iyong Image Gallery para sa iyong na-download na larawan</string>
+    <string name="check_old_versions">Lagyan ng check ang mga lumang bersyon</string>
+    <string name="check_translation_contributors">Suriin ang maraming mga taga-ambag na isinalin TubeMate sa kanilang wika. Maaari kang sumali sa kanila.</string>
+    <string name="choose_a_folder">Pumili ng isang folder</string>
+    <string name="choose_a_video">Pumili ng video</string>
+    <string name="choose_videos">Pumili ng mga video na ida-download</string>
+    <string name="clear_default_app">I-clear ang default na app</string>
+    <string name="clear_history">Limasin ang history</string>
+    <string name="clear_local_cache">I-clear ang lokal na cache</string>
+    <string name="clearing_local_cache_could_solve_the_problem">Mayroon ba kayong anumang mga problema? Pag-clear ang lokal na cache ay maaaring malutas ang problema.</string>
+    <string name="click_a_video_first">"Ang TubeMate ay nangangailangan ng ilang impormasyon para sa pag-parse.
+Mangyaring i-click ang anumang video isang beses mula sa pahina ng YouTube, pagkatapos ay subukang muli."</string>
+    <string name="clipboard_detection_is_disabled">"\"Hindi pinagana ang pagtukoy ng URL.
+Hindi matukoy ng TubeMate ang pagkopya ng URL mula sa Facebook, Instagram, at iba pang app.
+Maaari mo itong paganahin sa mga setting mamaya.\""</string>
+    <string name="clipboard_noti_message">Mag-tap dito upang buksan ang kinopyang URL ng video.</string>
+    <string name="close">malapit</string>
+    <string name="close_current_window">Gusto mo bang isara ang kasalukuyang window?</string>
+    <string name="com_copyright_not_supported_us">Hindi na sinusuportahan ang pag-download ng musika. Basahin ang http://bit.ly/2gNYq6l</string>
+    <string name="completed">Nakumpleto</string>
+    <string name="connecting_server">Pagkonekta sa server</string>
+    <string name="connection">koneksyon</string>
+    <string name="connections_on_mobile">Bilang ng mga koneksyon (Mobile)</string>
+    <string name="connections_on_wifi">Bilang ng mga koneksyon (Wi-Fi)</string>
+    <string name="convert">Isalin</string>
+    <string name="converter_can_not_access_folder">"' %1$s ' ay hindi maaaring ma-access ang mga panlabas na imbakan ng ' %2$s '."</string>
+    <string name="converter_enables_1080p_and_audio">Pinapagana ang pag-download ng 1080p at audio file.</string>
+    <string name="converting_without_app_switching">Nagko-convert na walang paglipat ng app.</string>
+    <string name="copy_link_url">Kopyahin ang address ng link</string>
+    <string name="create">Lumikha</string>
+    <string name="current_playlist">kasalukuyang playlist</string>
+    <string name="current_version">kasalukuyang bersyon</string>
+    <string name="default_caption_language">Default caption wika</string>
+    <string name="delete_all">Tanggalin ang lahat</string>
+    <string name="delete_caption">tanggalin ang caption</string>
+    <string name="delete_file_from_device">Tanggalin ang file mula sa device</string>
+    <string name="delete_unused_image_files">Tinatanggal hindi nagamit na mga file ng imahe at mga lokal na cache.</string>
+    <string name="description">Descrption</string>
+    <string name="desktop_mode_required">"Upang mag-download ng video, kailangan nitong lumipat sa desktop mode. Maaari kang bumalik sa mobile mode sa Mga Setting.
+Gusto mo bang magpatuloy?"</string>
+    <string name="desktop_pc">desktop</string>
+    <string name="device_doesnt_support_it">Ang aparato ay hindi sumusuporta sa ito.</string>
+    <string name="disable_clip_noti">I-disable ang notification ng pagbukas ng kopya ng URL</string>
+    <string name="disagree">hindi sumang-ayon</string>
+    <string name="dnlist_play_music">I-play bilang Musika</string>
+    <string name="do_you_like_to_continue">Gusto mo bang magpatuloy?</string>
+    <string name="do_you_really_want_remove_it">Nais mo ba talagang upang alisin ito?</string>
+    <string name="do_you_want_clear_cache">Gusto mo upang i-clear ang lokal na cache?</string>
+    <string name="do_you_want_exit">Gusto mo na bang umalis?</string>
+    <string name="do_you_want_play_with_caption">Gusto mo upang i-play na may mga caption?</string>
+    <string name="do_you_want_stop_all_before_exit">Gusto mo upang ihinto ang lahat sa pag-download bago lumabas?</string>
+    <string name="do_you_want_to_use_internal_player">Gusto mo bang gamitin ang mga panloob na player? Maaari mong baguhin ang iyong pinili sa mga setting sa ibang pagkakataon.</string>
+    <string name="do_you_want_try_again">Huwag mo nais na subukan ulit?</string>
+    <string name="do_you_want_update">Huwag mo nais na mag-upgrade?</string>
+    <string name="dont_forget_back_to_mobile">Kumpleto na ang pagsusuri. Huwag kalimutan na ikaw ay nasa desktop mode.</string>
+    <string name="dont_show_message_again">Huwag ipakita muli ang mensaheng ito.</string>
+    <string name="down_ask_edit_meta">Gusto mo bang i-edit ang metadata bago i-download?</string>
+    <string name="down_warn_edit_meta">Masyadong maraming mga file upang i-edit ang metadata. Maaari mong i-edit ang metadata pagkatapos mag-download.</string>
+    <string name="download">Download</string>
+    <string name="download_8k">8K Download (Eksperimento)</string>
+    <string name="download_8k_desc">\"I-enable ang 8K na opsyon.(8K na video ay hindi magpe-play nang maayos sa mga telepono)\"</string>
+    <string name="download_as_mp3">I-download bilang mp3</string>
+    <string name="download_available_captions">"Downloads magagamit caption at i-save ito bilang '.smi' file."</string>
+    <string name="download_button_show_up_in_video_page">I-download ang button ay magpapakita sa pahina ng video.</string>
+    <string name="download_captions">I-download ang mga caption</string>
+    <string name="download_folder_permission">\"Mula sa Android 10, kailangan ng TubeMate ng pahintulot sa pag-access para mag-install ng update. Mangyaring payagan ito, pagkatapos ay subukang muli.\"</string>
+    <string name="download_options">I-download ang Mga Opsyon</string>
+    <string name="downloader_err_file_exist">Umiiral na ang file.</string>
+    <string name="downloading_copyright_contents_prohibited">Nagda-download ng copyright na nilalaman ay hindi suportado. maaari mo itong hanapin mula sa panlabas na mga serbisyo ng musika.</string>
+    <string name="downloading_file">Nagda-download ng file</string>
+    <string name="downloads_videos_over_wifi_only">Downloads video sa paglipas ng Wi-Fi network lamang.</string>
+    <string name="edit">I-edit</string>
+    <string name="edit_music">Gupitin, Baguhin ang Impormasyon ng Musika/Album Art</string>
+    <string name="encrypted_might_not_downloadable">"Minsan '*' minarkahan video ay maaaring hindi nada-download. Kahit gayon, huwag mag-alala. Aayusin namin ito sa lalong madaling panahon."</string>
+    <string name="enqueue_download">Enqueue upang i-download sa ibang pagkakataon</string>
+    <string name="enqueue_only_guide">"Kung pinili mong mag-enqueue lamang, ang pag-download ay hindi magsisimula kaagad. Maaari mong simulan ang pag-download sa ibang pagkakataon sa pamamagitan ng 'Ipagpatuloy' o 'Ipagpatuloy ang Lahat' sa menu."</string>
+    <string name="enter_keyword">Magpasok ng keyword</string>
+    <string name="enter_title">Ipasok ang pamagat</string>
+    <string name="error">Sira</string>
+    <string name="exit">lumabas</string>
+    <string name="external_player">panlabas na player</string>
+    <string name="external_player_is_required">Panlabas na player ay kinakailangan.</string>
+    <string name="external_sd_access">"Upang magamit ang ibinahaging lugar ng iyong naaalis na SD card, mangyaring payagan ang pag-access dito.
+Para sa Android 10, i-click ang pindutan ng payagan sa ibaba sa susunod na screen."</string>
+    <string name="external_storage">panlabas na imbakan</string>
+    <string name="extract_audio">I-extract ang audio</string>
+    <string name="fail">mabigo</string>
+    <string name="failed_to_add_playlist">Nabigong idagdag sa playlist.</string>
+    <string name="failed_to_change_metadata">Nabigong baguhin ang metadata.</string>
+    <string name="failed_to_connect_server">Nabigong kumonekta sa server.</string>
+    <string name="failed_to_download">Nabigong i-download.</string>
+    <string name="failed_to_parse_video">Nabigong i-parse video.</string>
+    <string name="fast_download">Fast download</string>
+    <string name="faster_mp3_encoder">Mas mabilis MP3 Encoder</string>
+    <string name="fb_webview_login_error">Kailangan mo munang mag-sign in sa Facebook. Pagkatapos ay maaari kang mag-sign in sa Instagram gamit ang Facebook account.</string>
+    <string name="feedback">feedback</string>
+    <string name="file_not_found">Ang file ay hindi natagpuan.</string>
+    <string name="fix_yt_403">"Ikaw (iyong IP address) ay maaaring ma-block ng YouTube at may ilang opsyon na maaari mong subukang ayusin ito.
+- I-clear ang local(web) cache
+- Mag-sign in sa YouTube
+- \"I-clear ang Data\" sa impormasyon ng app.(Storage)
+- At palitan ang network o subukan lang mamaya (mga oras hanggang araw)
+
+Mangyaring pumili ng opsyon na gusto mong subukan.\""</string>
+    <string name="folder_has_been_changed">Ang folder na ay nabago na.</string>
+    <string name="folder_will_be_deleted_when_uninstalling">Ang folder na ay matatanggal kapag %1$s ay uninstall. Mangyaring i-backup file ang iyong mga media sa loob nito bago i-uninstall %1$s .</string>
+    <string name="for_advertisement_only">para sa advertisement lamang.</string>
+    <string name="for_clipboard_shortcut">"\"Kinakailangan ang 'DRAW OVER OTHER APPS' para matukoy ang pagkopya ng link sa clipboard. Kapag kinopya mo ang link ng video mula sa Facebook, Instagram, at iba pang app, maa-access mo ito agad gamit ang TubeMate.\""</string>
+    <string name="format_will_supported_later">Paumanhin, hindi pa sinusuportahan ang format na ito. Ngunit ito ay susuportahan mamaya.</string>
+    <string name="genuine_site_notice">"&lt;B>Manatiling Ligtas! Kunin ang Pinakabagong TubeMate mula sa Opisyal na Website:
+
+- https://tubemate.net
+
+
+* Babala!&lt;/B> Ang pag-install ng TubeMate mula sa hindi opisyal na mga mapagkukunan ay maaaring makapinsala.
+Inirerekomenda namin ang pag-iwas sa mga hindi opisyal na website na ito :
+- https://tubemate.tools
+- https://tubemate.tube
+- https://tubemateapk.org
+"</string>
+    <string name="guide_download_resolution">Piliin ang opsyon sa pag-download</string>
+    <string name="guide_download_swipe">Mag-swipe pakaliwa upang suriin ang pag-download</string>
+    <string name="guide_drawer_right">Lumipat ng pag-download, playlist, video, at musika sa pamamagitan ng pag-click sa tab o swiping</string>
+    <string name="guide_main_download">Tapikin upang i-download</string>
+    <string name="guide_main_swipe">Mag-swipe mula sa gilid</string>
+    <string name="guide_main_tab">Tapikin upang buksan ang isang bagong window</string>
+    <string name="guide_player_ff">Long pindutin para sa mabilis na pasulong sa panahon ng pag-play</string>
+    <string name="help">Tulong</string>
+    <string name="high_value_can_slow">Mataas na halaga ay maaaring makapagpabagal at i-lock ang aparato.</string>
+    <string name="if_not_supported_please_turn_off">Kung ito ay hindi sumusuporta sa iyong aparato, mangyaring i-off ito sa mga setting.</string>
+    <string name="if_trouble_with_new_converter_switch_it">Kung mayroon kang anumang mga problema sa bagong converter, maaari kang lumipat sa legacy sa mga setting.</string>
+    <string name="if_you_not_want_link_to_tubemate_click_it">"Kung hindi mo nais na maglunsad ng TubeMate kapag nag-click sa anumang link, i-click dito. Pagkatapos i-click 'I-clear ang mga default'."</string>
+    <string name="in_postprocessing">sa post-processing</string>
+    <string name="information">impormasyon</string>
+    <string name="initial_page">Initial Screen</string>
+    <string name="initializing_library">Sinisimulan ang library.</string>
+    <string name="install">I-install</string>
+    <string name="install_it_first">Paki-install muna ito at bigyan ng pahintulot kapag tinanong.</string>
+    <string name="install_warning_notice">"Nagsimulang magpakita ang Google ng babala para sa pag-install ng TubeMate. Ang TubeMate ay kasing ligtas nito.
+Mangyaring huwag pansinin lamang ito at i-click ang 'Higit pang mga detalye' at 'I-install pa rin'."</string>
+    <string name="internal_player">Panloob na player</string>
+    <string name="internal_storage">Panloob na storage</string>
+    <string name="interrupted">naantala</string>
+    <string name="invalid_folder">Hindi wastong I-download ang Folder: Pumunta sa mga setting at baguhin ang iyong folder ng pag-download.</string>
+    <string name="invalid_response_warning">"Mangyaring mag-login sa YouTube upang ayusin ang problema.
+: 'Di-wastong Tugon na Natanggap' o 'Captcha'"</string>
+    <string name="it_is_modified_and_contain_virus">Hackers ay nabago ang iyong TubeMate. ito ay maaaring maglaman ng isang virus.</string>
+    <string name="kitkat_cant_access_external_storage">Android 4.4 (KitKat) ay may limitadong pag-access sa mga panlabas na imbakan (SD card). I-download ang folder ay nagbago sa panloob na storage.</string>
+    <string name="language">wika</string>
+    <string name="legacy_converter">legacy Converter</string>
+    <string name="legacy_converter_deprecated">\"Wala nang suporta sa Legacy Converter. Lumipat sa bagong Converter.\"</string>
+    <string name="like_to_share_this">Gusto kong ibahagi ito.</string>
+    <string name="live_stream_not_support">Hindi suportado ang pag-download ng stream ng live</string>
+    <string name="loading">Nagkakarga</string>
+    <string name="local_cache_has_been_cleared">Lokal na cache ay nabura.</string>
+    <string name="log_in_first">Mag-log in muna para mag-download ng mga video</string>
+    <string name="long_press_to_change_the_order">Pindutin nang matagal upang baguhin ang pagkakasunud-sunod</string>
+    <string name="long_press_to_multi_select">Pindutin nang matagal upang multi-select</string>
+    <string name="mail_me_youtube_error">Nagkaroon ng problema sa pag-parse ng video. Gusto mong i-mail ang impormasyon para sa akin upang ayusin ang problema?</string>
+    <string name="max_simultaneous_downloads">Max. Ang sabay-sabay na Downloads</string>
+    <string name="media_library">Media library</string>
+    <string name="merging_files">Pinagsasama ang mga files</string>
+    <string name="metadata_has_been_changed">Metadata ay nabago na.</string>
+    <string name="mobile">mobile</string>
+    <string name="move">ilipat</string>
+    <string name="network">network</string>
+    <string name="network_is_not_available">Network ay hindi magagamit.</string>
+    <string name="network_is_unstable">Network ay hindi matatag.</string>
+    <string name="new_folder">Bagong folder</string>
+    <string name="new_look_and_features">Bagong hitsura at mga tampok.</string>
+    <string name="new_playlist">bagong playlist</string>
+    <string name="new_version">Bagong bersyon</string>
+    <string name="next">susunod</string>
+    <string name="no">Hindi</string>
+    <string name="no_space_left">Walang puwang na sa iyong aparato. Mangyaring alisin ang ilang mga file at subukan muli.</string>
+    <string name="normal_quality">Normal na Kalidad</string>
+    <string name="not_supported">Hindi suportado.</string>
+    <string name="not_writable">Hindi writable.</string>
+    <string name="notice">abiso</string>
+    <string name="notification_permission">Para mag-download nang walang pagkaantala</string>
+    <string name="notifies_download_completion_with_sound">Inaabisuhan download pagkumpleto may tunog.</string>
+    <string name="notify_with_sound">I-notify na may tunog</string>
+    <string name="offline_home">offline bahay</string>
+    <string name="old_versions_are_found">Ang lumang bersyon ay natagpuan. Ito ay ipinapayong upang alisin ang mga ito.</string>
+    <string name="open_app_info">Buksan ang Impormasyon ng App</string>
+    <string name="open_history_bookmark_by_swipe">Buksan ang kasaysayan at mga bookmark sa pamamagitan ng pag-swipe</string>
+    <string name="open_history_bookmark_by_swipe_and_drawer_button">Buksan ang kasaysayan at mga bookmark sa pamamagitan ng pag-swipe sa kaliwang sulok o pag-click pindutan ng drawer</string>
+    <string name="open_in_new_tab">Buksan sa bagong tab</string>
+    <string name="open_media_library_by_swipe_or_download_button">Buksan ang media library sa pamamagitan ng pag-swipe sa kanang gilid o pag-click pindutan ng library.</string>
+    <string name="open_website">Buksan ang website</string>
+    <string name="parsing_playlist">"Hinihimay at iniisa't isa ang playlist"</string>
+    <string name="parsing_video">Pag-parse ng video</string>
+    <string name="pause">Tumigil Sandali</string>
+    <string name="pause_all">I-pause ang lahat</string>
+    <string name="permissions_are_required">Pahintulot ay kinakailangan para sa TubeMate upang gumana nang maayos.</string>
+    <string name="play">maglaro</string>
+    <string name="play_as_music">I-play bilang Musika</string>
+    <string name="play_on_page">Play sa pahina</string>
+    <string name="player">Manlalaro</string>
+    <string name="playlist">playlist</string>
+    <string name="please_change_folder">Mangyaring baguhin ang mga folder sa mga setting.</string>
+    <string name="please_disconnect_from_pc">Kung ang aparato ay konektado sa isang computer, mangyaring alisin sa pagkakakonekta muna ito.</string>
+    <string name="please_feedback_if_problem_continues">Kung ang problema ay nagpatuloy, mangyaring feedback.</string>
+    <string name="please_install_slideme">Mangyaring i-install SlideME, at pagkatapos ay subukan ulit.</string>
+    <string name="please_reduce_speed_limit">Kung ang iyong aparato ay nakakakuha ng mabagal habang dina-download, mangyaring bawasan ang limit ng tulin.</string>
+    <string name="please_retry_postprocessing">Pakisubukang muli ang post-processing.</string>
+    <string name="please_turn_off_play_on_page">"Kung maaari mong marinig ngunit hindi maaaring makita, mangyaring i-off 'Play sa pahina ng' sa mga setting."</string>
+    <string name="please_turn_off_wifi_only">"Kung nais mong i-download ito sa mga mobile network, mangyaring i-off 'Wi-Fi lamang' sa mga setting."</string>
+    <string name="please_uninstall_and_reinstall_it">Mangyaring i-uninstall at muling i-install ito.</string>
+    <string name="please_use_m4a">"Mangyaring gamitin ang 'M4A / AAC'. Ito ay mas mabilis at mas mahusay sa kalidad kaysa sa 'MP3'. Karamihan sa mga mp3 player suportahan 'M4A / AAC'. Mangyaring gamitin ang 'MP3' lamang kapag nais mong ilipat ito sa lumang mp3 player."</string>
+    <string name="please_wait">Mangyari lamang na maghintay.</string>
+    <string name="possible_causes">mga posibleng dahilan</string>
+    <string name="postprocessing">Post processing</string>
+    <string name="pref_add_album_art">Magdagdag ng art ng album</string>
+    <string name="pref_dark_theme">Gamitin ang Madilim na Tema</string>
+    <string name="pref_detect_copying_link">Alamin ang pagkopya ng link</string>
+    <string name="pref_detect_copying_link_to_clipboard">Nakita ng pagkopya ng link sa clipboard at nagpapakita ng pindutan ng TubeMate. (Facebook, Instagram, atbp)</string>
+    <string name="pref_down_cap_asr_summary">Payagan ang awtomatikong isinalin na mga caption</string>
+    <string name="pref_down_cap_asr_title">isinalin</string>
+    <string name="pref_fix_ignore_doze_summary">Mangyaring ipaalam sa TubeMate huwag pansinin ang baterya optimization. Battery-optimize ay maaaring ihinto ang pag-download sa background.</string>
+    <string name="pref_fix_ignore_doze_title">Battery Optimization</string>
+    <string name="pref_include_dcim">Isama ang Mga Video sa Folder ng Camera</string>
+    <string name="pref_play_on_page_desc">Kung maaari mong marinig ngunit hindi makita ang anumang video sa pahina, mangyaring i-off ito.</string>
+    <string name="previous">nakaraan</string>
+    <string name="privacy_policy">Patakaran sa Privacy</string>
+    <string name="proxy_example_string">Ex. 123.4.5.6:1234 (pinaka proxies ay maaaring hindi gumana nang maayos)</string>
+    <string name="proxy_settings">Mga setting ng proxy (pang-eksperimento)</string>
+    <string name="recent_playlist">Kamakailang playlist</string>
+    <string name="refresh">Refresh</string>
+    <string name="refreshing_library">Nire-refresh ang media library.</string>
+    <string name="release_note">release Notes</string>
+    <string name="reload_to_download">Mangyaring pumunta sa website at i-click muli ang pindutan ng pag-download. Gumamit ng parehong pamagat upang magpatuloy.</string>
+    <string name="remove">alisin</string>
+    <string name="rename">Palitan ang pangalan ng</string>
+    <string name="required_for_1080">ito ay kinakailangan upang i-download 1080p at MP3 maayos.</string>
+    <string name="required_permission_in_settings">"Kailangan mong payagan ang mga kinakailangang pahintulot na gamitin ang TubeMate.
+Bubuksan nito ang App Info. Paki-click ang Mga Pahintulot at payagan ang mga ito."</string>
+    <string name="resume">Ipagpatuloy</string>
+    <string name="resume_all">ipagpatuloy ang lahat</string>
+    <string name="retry_to_download">Kailangang subukang muli. Paki-click muli ang download button.</string>
+    <string name="retrying">Sinusubukang muli</string>
+    <string name="save_as_mp3_might_not_work_some_devices">"Sa halip ng pag-convert, video Ang ay isi-save sa '.mp3' file extension. ito ay gumagana sa karamihan ng mga Android device. Ngunit hindi ito maaaring gumana sa ilang mga aparato."</string>
+    <string name="save_new_playlist">I-save bilang isang bagong playlist</string>
+    <string name="script_not_ready_try_later">Hindi pa nalo-load ang data sa YouTube. Mangyaring maghintay at subukan mamaya.</string>
+    <string name="sd_folder_changed">Nabago ang pag-download ng folder sa SD card.</string>
+    <string name="search">paghahanap</string>
+    <string name="select_resolution">Pakipili ang isang resolusyon.</string>
+    <string name="selects_language_for_youtube">Pinipili ng wika at lokasyon para sa YouTube</string>
+    <string name="send_log">Ipadala ang log</string>
+    <string name="send_log_for_parsing">Magpadala ng log file kapag mayroon kang anumang problema sa pag-parse ng video sa YouTube.</string>
+    <string name="session_is_out_of_date">Session ay luma na. Lokal na cache ay awtomatikong ma-clear. Subukan muli pagkatapos noon.</string>
+    <string name="settings">Mga Setting</string>
+    <string name="share">magbahagi</string>
+    <string name="show_all_media">Ipakita ang lahat ng media</string>
+    <string name="show_selected_folders">Ipakita ang media mula sa napiling mga folder</string>
+    <string name="shows_offline_page_instead_of_youtube">Palabas sa offline page sa halip na YouTube kapag TubeMate ay nagsisimula.</string>
+    <string name="sort">Pagsunud-sunurin</string>
+    <string name="speed_limit">Limit ng tulin</string>
+    <string name="storage">imbakan</string>
+    <string name="storage_cleanup">imbakan ng cleanup</string>
+    <string name="streaming_can_result_in_cost">Streaming mataas na kalidad na video sa loob ng mobile network ay maaaring magresulta sa labis na gastos.</string>
+    <string name="submit">Ipasa</string>
+    <string name="success">tagumpay</string>
+    <string name="switch_sessionless">"Nagkaroon ng error sa pag-download.
+Lilipat na ngayon ang TubeMate sa isang \"alternatibong mode\".
+Mare-reset ang mode na ito kapag na-restart ang app."</string>
+    <string name="tabbed_browsing">Naka-tab na pag-browse</string>
+    <string name="terms_of_service">Mga Tuntunin ng Paggamit</string>
+    <string name="there_is_no_old_versions">Walang lumang bersyon.</string>
+    <string name="title">pamagat</string>
+    <string name="to_save_files">Sine-save ng mga file.</string>
+    <string name="to_stop_music_at_phone_call">Humihinto musika kapag telepono rings.</string>
+    <string name="translation_contributors">* Nag-ambag ng pag saling wika</string>
+    <string name="troubleshooting">Pag-ayos</string>
+    <string name="try_again">Subukan muli</string>
+    <string name="try_new_converter">"Subukan ang lahat ng mga bagong ' %1$s ' !!"</string>
+    <string name="try_other_sites">Mangyaring subukan ang iba pang mga site.</string>
+    <string name="tubemate_must_be_used_for_private_purpose">[BABALA] ang TubeMate ay dapat na ginagamit para sa pribadong layunin lamang. Anumang komersyal na paggamit o muling pamimigay ng mga nilalaman ipinadala sa pamamagitan ng TubeMate ay mahigpit na ipinagbabawal.</string>
+    <string name="turn_off_on_quality_problem">I-on ito off kung mayroon kang anumang mga problema sa kalidad na may-convert na mga MP3 na file.</string>
+    <string name="turn_on_when_new_converter_problem">"I-on ito kung mayroon kang anumang mga problema sa bagong 'MP3 Video Converter'. Gumagana ito sa ARMv7 lamang."</string>
+    <string name="twitter_wait_warn">"Dahil sa isang isyu sa Twitter, kailangan mong iwanan ang TubeMate habang bukas ang pahina ng Twitter, at bumalik pagkatapos ng 3 minuto (1 minuto nang walang pag-login). Pagkatapos, gagana ang pag-download.
+Nais mo bang iwan ang app ngayon, at bumalik sa ibang pagkakataon?"</string>
+    <string name="type">uri</string>
+    <string name="update_consent">Tingnan/I-update ang Pahintulot</string>
+    <string name="upgrade">I-upgrade</string>
+    <string name="use_app_dir">Mayroong isyu sa paggamit ng nakabahaging folder. Gagamitin nito ang direktoryo ng app sa halip.</string>
+    <string name="use_multiple_connections_for_one_download">Ay gumagamit ng maramihang mga koneksyon para sa mabilis na download. Ang aktwal na bilis ay mag-iiba depende sa mga kondisyon ng network.</string>
+    <string name="user_interface">User interface</string>
+    <string name="uses_internal_player">Gumagamit ng mga panloob na audio at video player. Playlist ay palaging ay gumagamit ng panloob na player.</string>
+    <string name="uses_kbyptes_per_sec_instead_of_kbps">Gumagamit KB / s (KBytes / sec) sa halip na kbps (Kbits / seg) sa pag-download bilis. Ito ay mailalapat pagkatapos i-restart.</string>
+    <string name="uses_kbytes_per_sec">Gumagamit KBytes / sec</string>
+    <string name="video">Video</string>
+    <string name="video_folder">folder Video</string>
+    <string name="video_has_captions">Ang video na ito ay may mga caption.</string>
+    <string name="video_in_audioplay">Ang video na idinagdag sa audio playlist ay maglalaro bilang audio.</string>
+    <string name="video_is_downloaded_in_internal_storage">Ang video na ito ay nai-download sa panloob na storage.</string>
+    <string name="video_is_not_accessible">Ang video na ito ay hindi naa-access.</string>
+    <string name="w_continue">Magpatuloy</string>
+    <string name="warning_cap">BABALA</string>
+    <string name="webview_not_found">"Hindi makapagsimula ang TubeMate dahil maaaring nag-a-update ang iyong telepono ng Chrome browser o WebView sa ngayon.
+Paki-restart ang app sa ibang pagkakataon."</string>
+    <string name="wifi_only">Wi-Fi lamang</string>
+    <string name="x_is_enabled">"' %1$s ' ay pinagana."</string>
+    <string name="yes">oo</string>
+    <string name="yesterday">kahapon</string>
+    <string name="you_can_try_other_converter">Maaari mong subukan ang iba pang mga MP3 converter.</string>
+    <string name="you_need_to_upgrade">Kailangan mong mag-upgrade.</string>
+    <string name="youtube_caption_on">Habang nagpe-play ang mga ad, hindi mada-download ang mga caption. Pakisubukang muli.</string>
+    <string name="youtube_mobile_has_crashed">YouTube mobile na sanhi ng pag-crash. Mangyaring gamitin ang website ng YouTube para sa isang habang.</string>
+    <string name="youtube_settings">Mga setting ng YouTube</string>
+    <string name="yt_js_change">Gumawa ng ilang pagbabago ang YouTube. Mangyaring i-restart ang app o subukan ito sa ibang pagkakataon.</string>
+    <string name="yt_login_age">"May age restriction ang video na ito.
+Mag-sign in sa YouTube gamit ang account na puwedeng manood ng mga video na may age restriction, at subukang muli."</string>
+    <string name="yt_login_bot">"Hinihiling ng YouTube na kumpirmahin mong hindi ka bot. Maaaring mangyari ito kapag gumagamit ka ng VPN o shared network.
+Mag-sign in sa YouTube, o i-off ang VPN at subukang muli."</string>
+    <string name="yt_login_ip_restricted">"Paulit-ulit na nabigong i-load ang video.
+Maaaring pansamantalang pinaghihigpitan ng Google ang iyong IP address. Maghintay hanggang sa maalis ang paghihigpit, o subukan ulit sa ibang network (lumipat sa Wi-Fi/mobile data o i-off ang VPN).
+(Para sa mga video na may age restriction o pang-miyembro, pakisuri din kung may access ang iyong account.)"</string>
+    <string name="yt_login_membership">"Ang video na ito ay para lang sa mga miyembro ng channel.
+Mag-sign in sa YouTube gamit ang account na miyembro ng channel na ito, pagkatapos ay subukan ulit."</string>
+    <string name="yt_login_session_failed">"Naka-sign in ka, pero hindi makuha ang impormasyon ng video na ito gamit ang iyong account.
+Hintaying matapos ang pag-load ng page, pagkatapos ay subukang muli."</string>
+    <string name="yt_reload">Maaaring hindi na-load nang maayos ang pahina sa YouTube. Magre-reload ito. Pakisubukang muli.</string>
+</resources>

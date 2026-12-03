@@ -1,0 +1,31 @@
+.class interface abstract Ll9/a$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Ll9/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x60a
+    name = "a"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Ll9/a$a$a;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract a(Z)Z
+.end method
+
+.method public abstract getId()Ljava/lang/String;
+.end method

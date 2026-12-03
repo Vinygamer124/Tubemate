@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <size android:height="@dimen/progress_thumb" android:width="@dimen/progress_thumb" />
+    <solid android:color="#ff0099cc" />
+    <stroke android:width="@dimen/progress_thumb_stroke" android:color="#aa0099cc" />
+    <corners android:radius="@dimen/progress_thumb_radius" />
+</shape>

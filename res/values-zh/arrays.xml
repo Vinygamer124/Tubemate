@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="initial_page_choice">
+        <item>上次访问的页面</item>
+        <item>YouTube的</item>
+        <item>网站列表</item>
+    </string-array>
+</resources>

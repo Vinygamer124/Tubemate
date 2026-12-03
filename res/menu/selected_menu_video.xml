@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_playlist_add" android:id="@id/add_selected_to_playlist" android:orderInCategory="1" android:title="@string/add_to_playlist" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/move" android:id="@id/move_selected" android:orderInCategory="1" android:title="@string/move" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/trash_white" android:id="@id/delete_selected" android:orderInCategory="1" android:title="@string/remove" app:showAsAction="ifRoom" />
+</menu>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25 ×</item>
+        <item>0,5 ×</item>
+        <item>0,75 ×</item>
+        <item>Normálne</item>
+        <item>1,25 ×</item>
+        <item>1,5 ×</item>
+        <item>2 ×</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>Posledná navštívená stránka</item>
+        <item>YouTube</item>
+        <item>Zoznam stránok</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>Podľa Názvu (Vzostupne)</item>
+        <item>Podľa Názvu (Zostupne)</item>
+        <item>Podľa Času (Vzostupne)</item>
+        <item>Podľa Času (Zostupne)</item>
+        <item>Podľa Veľkosti (Vzostupne)</item>
+        <item>Podľa Veľkosti (Zostupne)</item>
+        <item>Podľa Stavu (Pozastavené najprv)</item>
+    </string-array>
+</resources>

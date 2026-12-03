@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25×</item>
+        <item>0,5×</item>
+        <item>0,75×</item>
+        <item>Normál</item>
+        <item>1,25×</item>
+        <item>1,5×</item>
+        <item>2×</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>Utolsó látogatás</item>
+        <item>Youtube</item>
+        <item>Webhely lista</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>Név szerint (növekvő)</item>
+        <item>Név szerint (Csökkenő)</item>
+        <item>Hossz szerint (növekvő)</item>
+        <item>Hossz szerint (csökkenő)</item>
+        <item>Méret szerint (növekvő)</item>
+        <item>Méret szerint (Csökkenő)</item>
+        <item>Állapot szerint (szüneteltek először)</item>
+    </string-array>
+</resources>

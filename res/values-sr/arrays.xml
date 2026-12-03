@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Нормално</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="initial_page_choice">
+        <item>Последња посета</item>
+        <item>ЈуТјуб</item>
+        <item>Листа сајтова</item>
+    </string-array>
+    <string-array name="menu_sort">
+        <item>По имену (од А до Ž)</item>
+        <item>По имену (од Ž до А)</item>
+        <item>По времену (од најновијег)</item>
+        <item>По времену (од најстаријег)</item>
+        <item>По величини (од најмањег)</item>
+        <item>По величини (од највећег)</item>
+        <item>По статусу (прво паузирано)</item>
+    </string-array>
+</resources>
